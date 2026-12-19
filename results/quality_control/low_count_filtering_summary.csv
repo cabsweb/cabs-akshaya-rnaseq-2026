@@ -1,0 +1,5 @@
+Metric,Value
+Original genes,39376
+Genes retained,18195
+Genes removed,21181
+Filtering threshold,Count >= 10 in at least 4 samples

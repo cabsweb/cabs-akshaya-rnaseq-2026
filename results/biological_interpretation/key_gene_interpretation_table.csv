@@ -1,0 +1,16 @@
+GeneID,Symbol,Description,log2FoldChange,padj,GeneType,Regulation,Biological_Category
+3627,CXCL10,C-X-C motif chemokine ligand 10,4.963149297565291,6.581737590365317e-16,protein-coding,Upregulated,Chemokine signalling
+6351,CCL4,C-C motif chemokine ligand 4,4.019973421382306,3.545875056200945e-13,protein-coding,Upregulated,Chemokine signalling
+6289,SAA2,serum amyloid A2,8.306062979315135,1.680426091553147e-12,protein-coding,Upregulated,Acute-phase response
+3552,IL1A,interleukin 1 alpha,6.025552763734621,1.7664963069180245e-11,protein-coding,Upregulated,Inflammatory cytokine signalling
+9021,SOCS3,suppressor of cytokine signaling 3,4.9308248615233214,1.7664963069180245e-11,protein-coding,Upregulated,Cytokine signalling regulation
+115362,GBP5,guanylate binding protein 5,4.404727964129487,5.232135366618675e-10,protein-coding,Upregulated,Interferon response
+5068,REG3A,regenerating family member 3 alpha,9.121471336468357,2.221838510767109e-09,protein-coding,Upregulated,Intestinal antimicrobial defence
+2633,GBP1,guanylate binding protein 1,3.3669040348623205,1.5912030217099574e-08,protein-coding,Upregulated,Interferon response
+9507,ADAMTS4,ADAM metallopeptidase with thrombospondin type 1 motif 4,5.641739813031099,1.8954365961446157e-08,protein-coding,Upregulated,Extracellular matrix remodelling
+5328,PLAU,"plasminogen activator, urokinase",4.89865077467568,2.050649443461958e-08,protein-coding,Upregulated,Tissue remodelling
+9246,UBE2L6,ubiquitin conjugating enzyme E2 L6,2.9222511363250065,2.4694661933555435e-08,protein-coding,Upregulated,Interferon-associated response
+3383,ICAM1,intercellular adhesion molecule 1,3.968557258199505,9.475651893059401e-08,protein-coding,Upregulated,Cell adhesion and immune-cell recruitment
+834,CASP1,caspase 1,2.684217806332746,1.1388445137217497e-07,protein-coding,Upregulated,Inflammatory signalling
+10630,PDPN,podoplanin,5.044906081327206,1.760636643850032e-07,protein-coding,Upregulated,Cellular interaction and tissue remodelling
+115361,GBP4,guanylate binding protein 4,4.499226134404755,1.970559917179601e-07,protein-coding,Upregulated,Interferon response

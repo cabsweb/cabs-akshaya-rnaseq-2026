@@ -1,0 +1,542 @@
+Enrichment_Term,Analysis_Category,Adjusted_P_value,Therapeutic_Pathway,Matched_Genes,Interpretation
+Cytokine-cytokine receptor interaction,Upregulated_KEGG,1.165446613726898e-25,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Cytokine-cytokine receptor interaction,Upregulated_KEGG,1.165446613726898e-25,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Collagen-Containing Extracellular Matrix (GO:0062023),Upregulated_GO_CC,2.753899179709594e-25,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Cytokine Production (GO:0001819),Upregulated_GO_BP,8.337363107525677e-21,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Cytokine Production (GO:0001819),Upregulated_GO_BP,8.337363107525677e-21,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Cytokine Production (GO:0001819),Upregulated_GO_BP,8.337363107525677e-21,JAK-STAT signalling,JAK2;STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Cytokine Production (GO:0001819),Upregulated_GO_BP,8.337363107525677e-21,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Cytokine-Mediated Signaling Pathway (GO:0019221),Upregulated_GO_BP,4.073905001576367e-19,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Cytokine-Mediated Signaling Pathway (GO:0019221),Upregulated_GO_BP,4.073905001576367e-19,JAK-STAT signalling,JAK2;STAT1;STAT3,Candidate biological connection; requires further validation.
+Endoplasmic Reticulum Lumen (GO:0005788),Upregulated_GO_CC,1.4925712511214881e-18,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Endoplasmic Reticulum Lumen (GO:0005788),Upregulated_GO_CC,1.4925712511214881e-18,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Cellular Response To Lipopolysaccharide (GO:0071222),Upregulated_GO_BP,2.928291163163832e-18,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Cellular Response To Lipopolysaccharide (GO:0071222),Upregulated_GO_BP,2.928291163163832e-18,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Cellular Response To Molecule Of Bacterial Origin (GO:0071219),Upregulated_GO_BP,1.085162772226177e-17,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Response To Lipopolysaccharide (GO:0032496),Upregulated_GO_BP,2.1227825201046624e-17,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Response To Lipopolysaccharide (GO:0032496),Upregulated_GO_BP,2.1227825201046624e-17,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Viral protein interaction with cytokine and cytokine receptor,Upregulated_KEGG,2.6073312745220638e-17,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Rheumatoid arthritis,Upregulated_KEGG,2.800602362230476e-17,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Rheumatoid arthritis,Upregulated_KEGG,2.800602362230476e-17,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Cellular Response To Cytokine Stimulus (GO:0071345),Upregulated_GO_BP,9.150846288478511e-17,JAK-STAT signalling,JAK2;STAT1;STAT3,Candidate biological connection; requires further validation.
+Cellular Response To Cytokine Stimulus (GO:0071345),Upregulated_GO_BP,9.150846288478511e-17,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Inflammatory Response (GO:0006954),Upregulated_GO_BP,3.1595221453981684e-16,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Inflammatory Response (GO:0006954),Upregulated_GO_BP,3.1595221453981684e-16,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Inflammatory Response (GO:0006954),Upregulated_GO_BP,3.1595221453981684e-16,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Regulation Of Inflammatory Response (GO:0050727),Upregulated_GO_BP,4.364330425544302e-14,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Inflammatory Response (GO:0050727),Upregulated_GO_BP,4.364330425544302e-14,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Regulation Of Inflammatory Response (GO:0050727),Upregulated_GO_BP,4.364330425544302e-14,JAK-STAT signalling,JAK2;STAT3,Candidate biological connection; requires further validation.
+Regulation Of Inflammatory Response (GO:0050727),Upregulated_GO_BP,4.364330425544302e-14,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Inflammatory bowel disease,Upregulated_KEGG,8.6576299849109e-14,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Inflammatory bowel disease,Upregulated_KEGG,8.6576299849109e-14,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Inflammatory bowel disease,Upregulated_KEGG,8.6576299849109e-14,JAK-STAT signalling,STAT1;STAT3,Candidate biological connection; requires further validation.
+Osteoclast differentiation,Upregulated_KEGG,3.1551970906160774e-13,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Osteoclast differentiation,Upregulated_KEGG,3.1551970906160774e-13,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Cellular Response To Lipid (GO:0071396),Upregulated_GO_BP,3.246449335997201e-13,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Cytokine Activity (GO:0005125),Upregulated_GO_MF,1.7988758776841398e-12,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Cytokine Activity (GO:0005125),Upregulated_GO_MF,1.7988758776841398e-12,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Hematopoietic cell lineage,Upregulated_KEGG,2.1955787180152056e-12,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Cell Population Proliferation (GO:0042127),Upregulated_GO_BP,4.680463651902341e-12,JAK-STAT signalling,JAK2;STAT1;STAT3,Candidate biological connection; requires further validation.
+Pertussis,Upregulated_KEGG,6.996192456203415e-12,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Pertussis,Upregulated_KEGG,6.996192456203415e-12,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Regulation Of Angiogenesis (GO:0045765),Upregulated_GO_BP,7.475704330619076e-12,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Regulation Of Angiogenesis (GO:0045765),Upregulated_GO_BP,7.475704330619076e-12,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Receptor Ligand Activity (GO:0048018),Upregulated_GO_MF,8.980464532584931e-12,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Receptor Ligand Activity (GO:0048018),Upregulated_GO_MF,8.980464532584931e-12,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Regulation Of Cell Migration (GO:0030334),Upregulated_GO_BP,3.6880653776299307e-11,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Leishmaniasis,Upregulated_KEGG,3.690404486006371e-11,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Leishmaniasis,Upregulated_KEGG,3.690404486006371e-11,JAK-STAT signalling,JAK2;STAT1,Candidate biological connection; requires further validation.
+Regulation Of Interleukin-1 Beta Production (GO:0032651),Upregulated_GO_BP,1.0041691792580382e-10,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Interleukin-1 Beta Production (GO:0032651),Upregulated_GO_BP,1.0041691792580382e-10,JAK-STAT signalling,JAK2;STAT3,Candidate biological connection; requires further validation.
+Regulation Of Interleukin-1 Beta Production (GO:0032651),Upregulated_GO_BP,1.0041691792580382e-10,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Cell Population Proliferation (GO:0008284),Upregulated_GO_BP,1.0041691792580382e-10,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Cell Population Proliferation (GO:0008284),Upregulated_GO_BP,1.0041691792580382e-10,JAK-STAT signalling,JAK2;STAT1,Candidate biological connection; requires further validation.
+Positive Regulation Of Cell Population Proliferation (GO:0008284),Upregulated_GO_BP,1.0041691792580382e-10,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Amoebiasis,Upregulated_KEGG,1.2634152080864037e-10,TNF signalling,TNF,Candidate biological connection; requires further validation.
+PI3K-Akt signaling pathway,Upregulated_KEGG,3.593617689606601e-10,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Malaria,Upregulated_KEGG,3.98956974799468e-10,TNF signalling,TNF,Candidate biological connection; requires further validation.
+AGE-RAGE signaling pathway in diabetic complications,Upregulated_KEGG,6.192440727488333e-10,TNF signalling,TNF,Candidate biological connection; requires further validation.
+AGE-RAGE signaling pathway in diabetic complications,Upregulated_KEGG,6.192440727488333e-10,JAK-STAT signalling,JAK2;STAT1;STAT3,Candidate biological connection; requires further validation.
+Tuberculosis,Upregulated_KEGG,7.274371889431307e-10,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Tuberculosis,Upregulated_KEGG,7.274371889431307e-10,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Tuberculosis,Upregulated_KEGG,7.274371889431307e-10,JAK-STAT signalling,JAK2;STAT1,Candidate biological connection; requires further validation.
+Defense Response To Bacterium (GO:0042742),Upregulated_GO_BP,8.916797846241251e-10,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Peptidyl-Tyrosine Phosphorylation (GO:0050731),Upregulated_GO_BP,2.06191593251322e-09,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Peptidyl-Tyrosine Phosphorylation (GO:0050731),Upregulated_GO_BP,2.06191593251322e-09,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Peptidyl-Tyrosine Phosphorylation (GO:0050731),Upregulated_GO_BP,2.06191593251322e-09,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Regulation Of Tumor Necrosis Factor Production (GO:0032680),Upregulated_GO_BP,2.06191593251322e-09,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Regulation Of Tumor Necrosis Factor Production (GO:0032680),Upregulated_GO_BP,2.06191593251322e-09,JAK-STAT signalling,JAK2;STAT3,Candidate biological connection; requires further validation.
+Regulation Of Tumor Necrosis Factor Production (GO:0032680),Upregulated_GO_BP,2.06191593251322e-09,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Cellular Response To Oxygen-Containing Compound (GO:1901701),Upregulated_GO_BP,2.2427965000233967e-09,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Cell Motility (GO:2000147),Upregulated_GO_BP,2.368187199364484e-09,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+NOD-like receptor signaling pathway,Upregulated_KEGG,2.5345825214867502e-09,TNF signalling,TNF,Candidate biological connection; requires further validation.
+NOD-like receptor signaling pathway,Upregulated_KEGG,2.5345825214867502e-09,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Th17 cell differentiation,Upregulated_KEGG,2.9581854629949957e-09,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Th17 cell differentiation,Upregulated_KEGG,2.9581854629949957e-09,JAK-STAT signalling,JAK2;STAT1;STAT3,Candidate biological connection; requires further validation.
+Response To Type II Interferon (GO:0034341),Upregulated_GO_BP,4.3863167152380685e-09,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Response To Type II Interferon (GO:0034341),Upregulated_GO_BP,4.3863167152380685e-09,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Response To External Stimulus (GO:0032103),Upregulated_GO_BP,7.992483073631652e-09,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Response To External Stimulus (GO:0032103),Upregulated_GO_BP,7.992483073631652e-09,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Response To External Stimulus (GO:0032103),Upregulated_GO_BP,7.992483073631652e-09,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Angiogenesis (GO:0045766),Upregulated_GO_BP,8.830696775656391e-09,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Interleukin-1 Beta Production (GO:0032731),Upregulated_GO_BP,8.830696775656391e-09,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Interleukin-1 Beta Production (GO:0032731),Upregulated_GO_BP,8.830696775656391e-09,JAK-STAT signalling,JAK2;STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Interleukin-1 Beta Production (GO:0032731),Upregulated_GO_BP,8.830696775656391e-09,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Interleukin-1 Production (GO:0032732),Upregulated_GO_BP,9.713601926923275e-09,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Interleukin-1 Production (GO:0032732),Upregulated_GO_BP,9.713601926923275e-09,JAK-STAT signalling,JAK2;STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Interleukin-1 Production (GO:0032732),Upregulated_GO_BP,9.713601926923275e-09,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Cell Migration (GO:0030335),Upregulated_GO_BP,1.1028048782024502e-08,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Regulation Of T Cell Proliferation (GO:0042129),Upregulated_GO_BP,1.3494840128206389e-08,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Regulation Of T Cell Proliferation (GO:0042129),Upregulated_GO_BP,1.3494840128206389e-08,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Positive Regulation Of Vasculature Development (GO:1904018),Upregulated_GO_BP,1.4864013598657096e-08,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Regulation Of Interleukin-6 Production (GO:0032675),Upregulated_GO_BP,1.5076058765928468e-08,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Interleukin-6 Production (GO:0032675),Upregulated_GO_BP,1.5076058765928468e-08,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Regulation Of Interleukin-6 Production (GO:0032675),Upregulated_GO_BP,1.5076058765928468e-08,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Lipid and atherosclerosis,Upregulated_KEGG,1.5936516805977105e-08,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Lipid and atherosclerosis,Upregulated_KEGG,1.5936516805977105e-08,JAK-STAT signalling,JAK2;STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Tumor Necrosis Factor Superfamily Cytokine Production (GO:1903557),Upregulated_GO_BP,1.61326267360662e-08,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Tumor Necrosis Factor Superfamily Cytokine Production (GO:1903557),Upregulated_GO_BP,1.61326267360662e-08,JAK-STAT signalling,JAK2;STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Tumor Necrosis Factor Superfamily Cytokine Production (GO:1903557),Upregulated_GO_BP,1.61326267360662e-08,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Pathways in cancer,Upregulated_KEGG,1.6397441638855174e-08,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Pathways in cancer,Upregulated_KEGG,1.6397441638855174e-08,JAK-STAT signalling,JAK2;STAT1;STAT3,Candidate biological connection; requires further validation.
+Pathways in cancer,Upregulated_KEGG,1.6397441638855174e-08,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Chemokine signaling pathway,Upregulated_KEGG,1.737361501781214e-08,JAK-STAT signalling,JAK2;STAT1;STAT3,Candidate biological connection; requires further validation.
+Defense Response To Symbiont (GO:0140546),Upregulated_GO_BP,1.825769703807164e-08,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Positive Regulation Of Macromolecule Metabolic Process (GO:0010604),Upregulated_GO_BP,2.5455291477229303e-08,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Macromolecule Metabolic Process (GO:0010604),Upregulated_GO_BP,2.5455291477229303e-08,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Macromolecule Metabolic Process (GO:0010604),Upregulated_GO_BP,2.5455291477229303e-08,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+TNF signaling pathway,Upregulated_KEGG,3.0097819534676294e-08,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Intracellular Signal Transduction (GO:1902533),Upregulated_GO_BP,3.13351914560588e-08,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Intracellular Signal Transduction (GO:1902533),Upregulated_GO_BP,3.13351914560588e-08,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Intracellular Signal Transduction (GO:1902533),Upregulated_GO_BP,3.13351914560588e-08,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Positive Regulation Of Intracellular Signal Transduction (GO:1902533),Upregulated_GO_BP,3.13351914560588e-08,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Tumor Necrosis Factor Production (GO:0032760),Upregulated_GO_BP,3.783540126544972e-08,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Tumor Necrosis Factor Production (GO:0032760),Upregulated_GO_BP,3.783540126544972e-08,JAK-STAT signalling,JAK2;STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Tumor Necrosis Factor Production (GO:0032760),Upregulated_GO_BP,3.783540126544972e-08,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Smooth Muscle Cell Proliferation (GO:0048661),Upregulated_GO_BP,4.1903580084136723e-08,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Smooth Muscle Cell Proliferation (GO:0048661),Upregulated_GO_BP,4.1903580084136723e-08,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Positive Regulation Of Multicellular Organismal Process (GO:0051240),Upregulated_GO_BP,4.201411162849677e-08,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Multicellular Organismal Process (GO:0051240),Upregulated_GO_BP,4.201411162849677e-08,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Multicellular Organismal Process (GO:0051240),Upregulated_GO_BP,4.201411162849677e-08,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Positive Regulation Of Multicellular Organismal Process (GO:0051240),Upregulated_GO_BP,4.201411162849677e-08,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Defense Response To Virus (GO:0051607),Upregulated_GO_BP,5.009341499153372e-08,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Defense Response To Virus (GO:0051607),Upregulated_GO_BP,5.009341499153372e-08,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Response To Cytokine (GO:0034097),Upregulated_GO_BP,5.037783830720929e-08,JAK-STAT signalling,JAK2;STAT1,Candidate biological connection; requires further validation.
+Toll-like receptor signaling pathway,Upregulated_KEGG,5.345287054822909e-08,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Toll-like receptor signaling pathway,Upregulated_KEGG,5.345287054822909e-08,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Toxoplasmosis,Upregulated_KEGG,5.4519216932382193e-08,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Toxoplasmosis,Upregulated_KEGG,5.4519216932382193e-08,JAK-STAT signalling,JAK2;STAT1;STAT3,Candidate biological connection; requires further validation.
+Regulation Of Response To External Stimulus (GO:0032101),Upregulated_GO_BP,5.805890103141154e-08,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Regulation Of Response To External Stimulus (GO:0032101),Upregulated_GO_BP,5.805890103141154e-08,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Negative Regulation Of Cytokine Production (GO:0001818),Upregulated_GO_BP,6.699073229211632e-08,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Negative Regulation Of Cytokine Production (GO:0001818),Upregulated_GO_BP,6.699073229211632e-08,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of T Cell Activation (GO:0050870),Upregulated_GO_BP,7.18633370020316e-08,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of T Cell Activation (GO:0050870),Upregulated_GO_BP,7.18633370020316e-08,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Regulation Of Osteoclast Differentiation (GO:0045670),Upregulated_GO_BP,1.0079995082212952e-07,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Osteoclast Differentiation (GO:0045670),Upregulated_GO_BP,1.0079995082212952e-07,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Cellular Process (GO:0048522),Upregulated_GO_BP,1.0490261688476625e-07,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Type II Interferon Production (GO:0032649),Upregulated_GO_BP,1.0490261688476625e-07,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Regulation Of Type II Interferon Production (GO:0032649),Upregulated_GO_BP,1.0490261688476625e-07,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Response To Peptide (GO:1901652),Upregulated_GO_BP,1.5628496348109184e-07,JAK-STAT signalling,STAT1;STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Inflammatory Response (GO:0050729),Upregulated_GO_BP,1.7386523228760585e-07,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Inflammatory Response (GO:0050729),Upregulated_GO_BP,1.7386523228760585e-07,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Inflammatory Response (GO:0050729),Upregulated_GO_BP,1.7386523228760585e-07,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Graft-versus-host disease,Upregulated_KEGG,1.7944044898708189e-07,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Proteoglycans in cancer,Upregulated_KEGG,2.1099352264383814e-07,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Proteoglycans in cancer,Upregulated_KEGG,2.1099352264383814e-07,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Proteoglycans in cancer,Upregulated_KEGG,2.1099352264383814e-07,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+IL-17 signaling pathway,Upregulated_KEGG,2.462933897485693e-07,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Signal Transduction (GO:0009967),Upregulated_GO_BP,3.639686751405223e-07,JAK-STAT signalling,JAK2;STAT3,Candidate biological connection; requires further validation.
+Systemic lupus erythematosus,Upregulated_KEGG,3.8615725473601065e-07,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of ERK1 And ERK2 Cascade (GO:0070374),Upregulated_GO_BP,3.975638223822577e-07,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Negative Regulation Of Apoptotic Process (GO:0043066),Upregulated_GO_BP,4.98294596660355e-07,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Negative Regulation Of Apoptotic Process (GO:0043066),Upregulated_GO_BP,4.98294596660355e-07,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Skeletal System Development (GO:0001501),Upregulated_GO_BP,4.98294596660355e-07,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Gene Expression (GO:0010628),Upregulated_GO_BP,5.04167031370866e-07,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Gene Expression (GO:0010628),Upregulated_GO_BP,5.04167031370866e-07,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Gene Expression (GO:0010628),Upregulated_GO_BP,5.04167031370866e-07,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Interleukin-8 Production (GO:0032757),Upregulated_GO_BP,5.213296886517586e-07,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Interleukin-8 Production (GO:0032757),Upregulated_GO_BP,5.213296886517586e-07,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Epithelial Cell Proliferation (GO:0050679),Upregulated_GO_BP,5.337755855583553e-07,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Epithelial Cell Proliferation (GO:0050679),Upregulated_GO_BP,5.337755855583553e-07,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Interleukin-6 Production (GO:0032755),Upregulated_GO_BP,5.601935549127625e-07,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Interleukin-6 Production (GO:0032755),Upregulated_GO_BP,5.601935549127625e-07,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Interleukin-6 Production (GO:0032755),Upregulated_GO_BP,5.601935549127625e-07,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Regulation Of Peptidyl-Tyrosine Phosphorylation (GO:0050730),Upregulated_GO_BP,6.009490683841497e-07,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Regulation Of Peptidyl-Tyrosine Phosphorylation (GO:0050730),Upregulated_GO_BP,6.009490683841497e-07,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Regulation Of ERK1 And ERK2 Cascade (GO:0070372),Upregulated_GO_BP,6.078081746620526e-07,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Allograft rejection,Upregulated_KEGG,6.669879114424463e-07,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Chagas disease,Upregulated_KEGG,7.272652363801967e-07,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Membrane Raft (GO:0045121),Upregulated_GO_CC,7.440687998398937e-07,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Membrane Raft (GO:0045121),Upregulated_GO_CC,7.440687998398937e-07,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Intracellular Organelle Lumen (GO:0070013),Upregulated_GO_CC,7.440687998398937e-07,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Intracellular Organelle Lumen (GO:0070013),Upregulated_GO_CC,7.440687998398937e-07,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Intracellular Organelle Lumen (GO:0070013),Upregulated_GO_CC,7.440687998398937e-07,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Regulation Of Defense Response (GO:0031347),Upregulated_GO_BP,9.698218435203414e-07,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Regulation Of Defense Response (GO:0031347),Upregulated_GO_BP,9.698218435203414e-07,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Regulation Of Interleukin-8 Production (GO:0032677),Upregulated_GO_BP,1.1989988427355186e-06,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Interleukin-8 Production (GO:0032677),Upregulated_GO_BP,1.1989988427355186e-06,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Cytokine Production Involved In Inflammatory Response (GO:1900017),Upregulated_GO_BP,1.2830236661533512e-06,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Cytokine Production Involved In Inflammatory Response (GO:1900017),Upregulated_GO_BP,1.2830236661533512e-06,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Negative Regulation Of Multicellular Organismal Process (GO:0051241),Upregulated_GO_BP,1.3118989446498183e-06,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of MAPK Cascade (GO:0043410),Upregulated_GO_BP,1.5175739003220702e-06,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Coronavirus disease,Upregulated_KEGG,1.5201052168070057e-06,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Coronavirus disease,Upregulated_KEGG,1.5201052168070057e-06,JAK-STAT signalling,STAT1;STAT3,Candidate biological connection; requires further validation.
+Fluid shear stress and atherosclerosis,Upregulated_KEGG,1.5201052168070057e-06,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Acute Inflammatory Response (GO:0002675),Upregulated_GO_BP,1.5702405641607713e-06,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Endothelial Cell Proliferation (GO:0001936),Upregulated_GO_BP,2.31020764214503e-06,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Regulation Of Endothelial Cell Proliferation (GO:0001936),Upregulated_GO_BP,2.31020764214503e-06,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of T Cell Proliferation (GO:0042102),Upregulated_GO_BP,2.6889043127241884e-06,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of T Cell Proliferation (GO:0042102),Upregulated_GO_BP,2.6889043127241884e-06,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Type I diabetes mellitus,Upregulated_KEGG,2.9183930783632085e-06,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Cellular Response To Type II Interferon (GO:0071346),Upregulated_GO_BP,3.0006216335572563e-06,JAK-STAT signalling,JAK2;STAT1,Candidate biological connection; requires further validation.
+Cellular Response To Type II Interferon (GO:0071346),Upregulated_GO_BP,3.0006216335572563e-06,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Defense Response (GO:0031349),Upregulated_GO_BP,3.0245950384140054e-06,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Defense Response (GO:0031349),Upregulated_GO_BP,3.0245950384140054e-06,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Defense Response (GO:0031349),Upregulated_GO_BP,3.0245950384140054e-06,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Regulation Of Interleukin-10 Production (GO:0032653),Upregulated_GO_BP,3.10241908670113e-06,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Regulation Of Interleukin-10 Production (GO:0032653),Upregulated_GO_BP,3.10241908670113e-06,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Regulation Of Interleukin-12 Production (GO:0032655),Upregulated_GO_BP,3.110888911861406e-06,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Regulation Of MAP Kinase Activity (GO:0043405),Upregulated_GO_BP,3.3720319554275226e-06,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Negative Regulation Of Angiogenesis (GO:0016525),Upregulated_GO_BP,3.3950886895935057e-06,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Negative Regulation Of Angiogenesis (GO:0016525),Upregulated_GO_BP,3.3950886895935057e-06,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Positive Regulation Of Protein Phosphorylation (GO:0001934),Upregulated_GO_BP,4.045603457362545e-06,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Protein Phosphorylation (GO:0001934),Upregulated_GO_BP,4.045603457362545e-06,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Regulation Of Cytokine Production Involved In Inflammatory Response (GO:1900015),Upregulated_GO_BP,7.734872488085225e-06,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Cytokine Production Involved In Inflammatory Response (GO:1900015),Upregulated_GO_BP,7.734872488085225e-06,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Lymphocyte Proliferation (GO:0050671),Upregulated_GO_BP,1.0764056593699044e-05,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Lymphocyte Proliferation (GO:0050671),Upregulated_GO_BP,1.0764056593699044e-05,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Negative Regulation Of Macromolecule Metabolic Process (GO:0010605),Upregulated_GO_BP,1.151711357776994e-05,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Negative Regulation Of Macromolecule Metabolic Process (GO:0010605),Upregulated_GO_BP,1.151711357776994e-05,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Regulation Of Tyrosine Phosphorylation Of STAT Protein (GO:0042509),Upregulated_GO_BP,1.4661580627991585e-05,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Tyrosine Phosphorylation Of STAT Protein (GO:0042509),Upregulated_GO_BP,1.4661580627991585e-05,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Regulation Of Tyrosine Phosphorylation Of STAT Protein (GO:0042509),Upregulated_GO_BP,1.4661580627991585e-05,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Positive Regulation Of Type II Interferon Production (GO:0032729),Upregulated_GO_BP,1.597663707056257e-05,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Type II Interferon Production (GO:0032729),Upregulated_GO_BP,1.597663707056257e-05,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Regulation Of Platelet Activation (GO:0010543),Upregulated_GO_BP,1.8093848846374143e-05,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Positive Regulation Of Chemokine Production (GO:0032722),Upregulated_GO_BP,1.9484512957878588e-05,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Chemokine Production (GO:0032722),Upregulated_GO_BP,1.9484512957878588e-05,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+JAK-STAT signaling pathway,Upregulated_KEGG,2.177837164227245e-05,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+JAK-STAT signaling pathway,Upregulated_KEGG,2.177837164227245e-05,JAK-STAT signalling,JAK2;STAT1;STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Tyrosine Phosphorylation Of STAT Protein (GO:0042531),Upregulated_GO_BP,2.423560188161939e-05,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Tyrosine Phosphorylation Of STAT Protein (GO:0042531),Upregulated_GO_BP,2.423560188161939e-05,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Tyrosine Phosphorylation Of STAT Protein (GO:0042531),Upregulated_GO_BP,2.423560188161939e-05,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Apoptotic Process (GO:0006915),Upregulated_GO_BP,2.6078413398737222e-05,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Human cytomegalovirus infection,Upregulated_KEGG,2.869116278919973e-05,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Human cytomegalovirus infection,Upregulated_KEGG,2.869116278919973e-05,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Response To Molecule Of Bacterial Origin (GO:0002237),Upregulated_GO_BP,3.1122310443701485e-05,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Negative Regulation Of Cell Population Proliferation (GO:0008285),Upregulated_GO_BP,3.908277714661753e-05,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Negative Regulation Of Cell Population Proliferation (GO:0008285),Upregulated_GO_BP,3.908277714661753e-05,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Influenza A,Upregulated_KEGG,4.69267610752376e-05,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Influenza A,Upregulated_KEGG,4.69267610752376e-05,JAK-STAT signalling,JAK2;STAT1,Candidate biological connection; requires further validation.
+Th1 and Th2 cell differentiation,Upregulated_KEGG,4.763531710991687e-05,JAK-STAT signalling,JAK2;STAT1,Candidate biological connection; requires further validation.
+Regulation Of Endothelial Cell Apoptotic Process (GO:2000351),Upregulated_GO_BP,4.836785561716021e-05,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Focal Adhesion (GO:0005925),Upregulated_GO_CC,4.894849867870078e-05,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+African trypanosomiasis,Upregulated_KEGG,5.127172077766256e-05,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Transmembrane Receptor Protein Tyrosine Kinase Signaling Pathway (GO:0007169),Upregulated_GO_BP,5.185658386446634e-05,JAK-STAT signalling,JAK2;STAT3,Candidate biological connection; requires further validation.
+Regulation Of Apoptotic Process (GO:0042981),Upregulated_GO_BP,5.416074516939862e-05,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Apoptotic Process (GO:0042981),Upregulated_GO_BP,5.416074516939862e-05,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Regulation Of Apoptotic Process (GO:0042981),Upregulated_GO_BP,5.416074516939862e-05,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Asthma,Upregulated_KEGG,5.4916489960137126e-05,TNF signalling,TNF,Candidate biological connection; requires further validation.
+NF-kappa B signaling pathway,Upregulated_KEGG,5.540836760727881e-05,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Phosphatidylinositol 3-Kinase Signaling (GO:0014068),Upregulated_GO_BP,6.024216114209947e-05,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Phosphatidylinositol 3-Kinase Signaling (GO:0014068),Upregulated_GO_BP,6.024216114209947e-05,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Negative Regulation Of Endothelial Cell Migration (GO:0010596),Upregulated_GO_BP,6.47876922215986e-05,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Phagocytosis (GO:0050764),Upregulated_GO_BP,7.252982933445587e-05,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Cellular Response To Tumor Necrosis Factor (GO:0071356),Upregulated_GO_BP,7.303582684012937e-05,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Cellular Response To Tumor Necrosis Factor (GO:0071356),Upregulated_GO_BP,7.303582684012937e-05,JAK-STAT signalling,JAK2;STAT1,Candidate biological connection; requires further validation.
+Cell-Substrate Junction (GO:0030055),Upregulated_GO_CC,7.525220082892022e-05,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Legionellosis,Upregulated_KEGG,9.923111098753063e-05,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Protease Binding (GO:0002020),Upregulated_GO_MF,0.0001053157153009,TNF signalling,TNF,Candidate biological connection; requires further validation.
+PD-L1 expression and PD-1 checkpoint pathway in cancer,Upregulated_KEGG,0.0001159050371873,JAK-STAT signalling,JAK2;STAT1;STAT3,Candidate biological connection; requires further validation.
+Response To Organic Cyclic Compound (GO:0014070),Upregulated_GO_BP,0.0001176079597815,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Response To Organic Cyclic Compound (GO:0014070),Upregulated_GO_BP,0.0001176079597815,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Nitric-Oxide Synthase Biosynthetic Process (GO:0051770),Upregulated_GO_BP,0.0001176079597815,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Regulation Of Chemokine Production (GO:0032642),Upregulated_GO_BP,0.0001182297343717,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Chemokine Production (GO:0032642),Upregulated_GO_BP,0.0001182297343717,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Regulation Of Blood Vessel Endothelial Cell Migration (GO:0043535),Upregulated_GO_BP,0.0001475788609237,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Nitric Oxide Biosynthetic Process (GO:0045428),Upregulated_GO_BP,0.000155638033732,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Nitric Oxide Biosynthetic Process (GO:0045428),Upregulated_GO_BP,0.000155638033732,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Positive Regulation Of Production Of Molecular Mediator Of Immune Response (GO:0002702),Upregulated_GO_BP,0.000155638033732,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Plasma Membrane Raft (GO:0044853),Upregulated_GO_CC,0.0001592203128312,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Macrophage Activation (GO:0042116),Upregulated_GO_BP,0.0001600568767099,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Macrophage Activation (GO:0042116),Upregulated_GO_BP,0.0001600568767099,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Positive Regulation Of Lymphocyte Activation (GO:0051251),Upregulated_GO_BP,0.0001771542891527,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Negative Regulation Of Programmed Cell Death (GO:0043069),Upregulated_GO_BP,0.0001995954470531,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Macromolecule Biosynthetic Process (GO:0010557),Upregulated_GO_BP,0.0002012066144484,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Negative Regulation Of Cellular Process (GO:0048523),Upregulated_GO_BP,0.000203552404783,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Positive Regulation Of Protein Serine/Threonine Kinase Activity (GO:0071902),Upregulated_GO_BP,0.0002078281654957,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Protein Serine/Threonine Kinase Activity (GO:0071902),Upregulated_GO_BP,0.0002078281654957,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Negative Regulation Of Endothelial Cell Proliferation (GO:0001937),Upregulated_GO_BP,0.0002115208149593,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Negative Regulation Of Interleukin-10 Production (GO:0032693),Upregulated_GO_BP,0.0002115208149593,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Kaposi sarcoma-associated herpesvirus infection,Upregulated_KEGG,0.0002271552910859,JAK-STAT signalling,JAK2;STAT1;STAT3,Candidate biological connection; requires further validation.
+Lipopolysaccharide-Mediated Signaling Pathway (GO:0031663),Upregulated_GO_BP,0.0002296599534178,TNF signalling,TNF,Candidate biological connection; requires further validation.
+MAPK signaling pathway,Upregulated_KEGG,0.0002373158063564,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Metabolic Process (GO:0009893),Upregulated_GO_BP,0.0002605490838093,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Metabolic Process (GO:0009893),Upregulated_GO_BP,0.0002605490838093,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Peptidyl-Tyrosine Modification (GO:0018212),Upregulated_GO_BP,0.0002628467739396,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Natural killer cell mediated cytotoxicity,Upregulated_KEGG,0.0002715459884588,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Cell Adhesion (GO:0030155),Upregulated_GO_BP,0.0003079338193861,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Cytoplasmic Vesicle Membrane (GO:0030659),Upregulated_GO_CC,0.0003284124051889,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Microglial Cell Activation (GO:0001774),Upregulated_GO_BP,0.0003487276225553,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Microglial Cell Activation (GO:0001774),Upregulated_GO_BP,0.0003487276225553,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Growth Factor Receptor Binding (GO:0070851),Upregulated_GO_MF,0.0003513500379938,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Regulation Of Phosphatidylinositol 3-Kinase Signaling (GO:0014066),Upregulated_GO_BP,0.0003674988753622,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Phosphatidylinositol 3-Kinase Signaling (GO:0014066),Upregulated_GO_BP,0.0003674988753622,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Positive Regulation Of Cytokine-Mediated Signaling Pathway (GO:0001961),Upregulated_GO_BP,0.0004074333884356,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of NF-kappaB Transcription Factor Activity (GO:0051092),Upregulated_GO_BP,0.0004074333884356,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of NF-kappaB Transcription Factor Activity (GO:0051092),Upregulated_GO_BP,0.0004074333884356,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of NF-kappaB Transcription Factor Activity (GO:0051092),Upregulated_GO_BP,0.0004074333884356,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Defense Response To Gram-negative Bacterium (GO:0050829),Upregulated_GO_BP,0.0004074333884356,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Heterotypic Cell-Cell Adhesion (GO:0034116),Upregulated_GO_BP,0.0004435473804195,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Leukocyte Proliferation (GO:0070665),Upregulated_GO_BP,0.0004435473804195,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Regulation Of Cytokine Production (GO:0001817),Upregulated_GO_BP,0.0004472215212831,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Negative Regulation Of Interleukin-6 Production (GO:0032715),Upregulated_GO_BP,0.0005120588064511,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Bounding Membrane Of Organelle (GO:0098588),Upregulated_GO_CC,0.0005487617762251,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Caveola (GO:0005901),Upregulated_GO_CC,0.0005487748117628,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Regulation Of MAPK Cascade (GO:0043408),Upregulated_GO_BP,0.0005849791625218,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Negative Regulation Of Blood Vessel Morphogenesis (GO:2000181),Upregulated_GO_BP,0.0006957017285783,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Negative Regulation Of Gene Expression (GO:0010629),Upregulated_GO_BP,0.0007503122067225,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Negative Regulation Of Gene Expression (GO:0010629),Upregulated_GO_BP,0.0007503122067225,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Protein Homodimerization Activity (GO:0042803),Upregulated_GO_MF,0.0007632040977184,JAK-STAT signalling,STAT1;STAT3,Candidate biological connection; requires further validation.
+Regulation Of Nitric-Oxide Synthase Biosynthetic Process (GO:0051769),Upregulated_GO_BP,0.0007766630377279,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+C-type lectin receptor signaling pathway,Upregulated_KEGG,0.000776991229761,TNF signalling,TNF,Candidate biological connection; requires further validation.
+C-type lectin receptor signaling pathway,Upregulated_KEGG,0.000776991229761,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+C-type lectin receptor signaling pathway,Upregulated_KEGG,0.000776991229761,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Positive Regulation Of Leukocyte Cell-Cell Adhesion (GO:1903039),Upregulated_GO_BP,0.0007896788616438,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Endocytic Vesicle (GO:0030139),Upregulated_GO_CC,0.0008134101154335,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Regulation Of Protein Phosphorylation (GO:0001932),Upregulated_GO_BP,0.00081354284443,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Neuron Death (GO:1901216),Upregulated_GO_BP,0.0008894212454713,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Neuron Death (GO:1901216),Upregulated_GO_BP,0.0008894212454713,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Cellular Component Organization (GO:0051130),Upregulated_GO_BP,0.0008908524588379,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Endothelial Cell Proliferation (GO:0001938),Upregulated_GO_BP,0.0009333402916704,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Cell Death (GO:0010942),Upregulated_GO_BP,0.0009585861672821,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Cell Death (GO:0010942),Upregulated_GO_BP,0.0009585861672821,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Negative Regulation Of Inflammatory Response (GO:0050728),Upregulated_GO_BP,0.0009838849926685,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Hemopoiesis (GO:0030097),Upregulated_GO_BP,0.0011173326790063,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Extrinsic Apoptotic Signaling Pathway (GO:2001238),Upregulated_GO_BP,0.0011294542434659,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Interleukin-12 Production (GO:0032735),Upregulated_GO_BP,0.0011294542434659,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of miRNA Metabolic Process (GO:2000630),Upregulated_GO_BP,0.0011295681100779,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of miRNA Metabolic Process (GO:2000630),Upregulated_GO_BP,0.0011295681100779,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Negative Regulation Of Signal Transduction (GO:0009968),Upregulated_GO_BP,0.0011295681100779,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Endocytosis (GO:0045807),Upregulated_GO_BP,0.0014192430380963,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Interleukin-10 Production (GO:0032733),Upregulated_GO_BP,0.0015109875620796,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Interleukin-10 Production (GO:0032733),Upregulated_GO_BP,0.0015109875620796,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Regulation Of Heterotypic Cell-Cell Adhesion (GO:0034114),Upregulated_GO_BP,0.0015109875620796,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of DNA-binding Transcription Factor Activity (GO:0051091),Upregulated_GO_BP,0.0015967471065766,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of DNA-binding Transcription Factor Activity (GO:0051091),Upregulated_GO_BP,0.0015967471065766,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of DNA-binding Transcription Factor Activity (GO:0051091),Upregulated_GO_BP,0.0015967471065766,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of miRNA Transcription (GO:1902895),Upregulated_GO_BP,0.0016710536004572,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of miRNA Transcription (GO:1902895),Upregulated_GO_BP,0.0016710536004572,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Cytokine Receptor Binding (GO:0005126),Upregulated_GO_MF,0.0017371477163236,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Cytokine Receptor Binding (GO:0005126),Upregulated_GO_MF,0.0017371477163236,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Response To Tumor Necrosis Factor (GO:0034612),Upregulated_GO_BP,0.0018617001754351,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Antigen processing and presentation,Upregulated_KEGG,0.0019297270740846,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Response To Interferon-Beta (GO:0035456),Upregulated_GO_BP,0.0019780092253573,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Positive Regulation Of Defense Response To Virus By Host (GO:0002230),Upregulated_GO_BP,0.0019780092253573,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Defense Response To Virus By Host (GO:0002230),Upregulated_GO_BP,0.0019780092253573,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Regulation Of Receptor Signaling Pathway Via JAK-STAT (GO:0046425),Upregulated_GO_BP,0.0020516268759008,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Receptor Signaling Pathway Via JAK-STAT (GO:0046425),Upregulated_GO_BP,0.0020516268759008,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Regulation Of Gene Expression (GO:0010468),Upregulated_GO_BP,0.0020994576803391,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Gene Expression (GO:0010468),Upregulated_GO_BP,0.0020994576803391,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Regulation Of Gene Expression (GO:0010468),Upregulated_GO_BP,0.0020994576803391,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Regulation Of Smooth Muscle Cell Proliferation (GO:0048660),Upregulated_GO_BP,0.0022096318154906,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Smooth Muscle Cell Proliferation (GO:0048660),Upregulated_GO_BP,0.0022096318154906,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Measles,Upregulated_KEGG,0.0023123737213317,JAK-STAT signalling,STAT1;STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Platelet Aggregation (GO:1901731),Upregulated_GO_BP,0.0025655353182306,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Positive Regulation Of T-helper 1 Type Immune Response (GO:0002827),Upregulated_GO_BP,0.0025655353182306,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Leukocyte Migration (GO:0002687),Upregulated_GO_BP,0.0025655353182306,TNF signalling,TNF,Candidate biological connection; requires further validation.
+T-helper Cell Lineage Commitment (GO:0002295),Upregulated_GO_BP,0.0025655353182306,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Platelet Activation (GO:0010572),Upregulated_GO_BP,0.0027723902898613,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Hypertrophic cardiomyopathy,Upregulated_KEGG,0.0033223199167074,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Apoptotic Signaling Pathway (GO:2001235),Upregulated_GO_BP,0.0034153290694359,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Negative Regulation Of Epithelial Cell Proliferation (GO:0050680),Upregulated_GO_BP,0.0034153290694359,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Peptidyl-Tyrosine Phosphorylation (GO:0018108),Upregulated_GO_BP,0.0034153290694359,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Regulation Of Nitric-Oxide Synthase Activity (GO:0050999),Upregulated_GO_BP,0.0035872932871336,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Leukocyte Adhesion To Vascular Endothelial Cell (GO:1904996),Upregulated_GO_BP,0.0035872932871336,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Natural Killer Cell Activation (GO:0032816),Upregulated_GO_BP,0.0035872932871336,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Natural Killer Cell Activation (GO:0032816),Upregulated_GO_BP,0.0035872932871336,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Positive Regulation Of Alpha-Beta T Cell Activation (GO:0046635),Upregulated_GO_BP,0.0035872932871336,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Endothelial Cell Migration (GO:0043542),Upregulated_GO_BP,0.0038175031245744,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Negative Regulation Of Blood Vessel Endothelial Cell Migration (GO:0043537),Upregulated_GO_BP,0.0039417351466971,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Cellular Biosynthetic Process (GO:0031328),Upregulated_GO_BP,0.0044195834066562,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Transcription By RNA Polymerase II (GO:0045944),Upregulated_GO_BP,0.0044984378695371,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Transcription By RNA Polymerase II (GO:0045944),Upregulated_GO_BP,0.0044984378695371,JAK-STAT signalling,STAT1;STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Transcription By RNA Polymerase II (GO:0045944),Upregulated_GO_BP,0.0044984378695371,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of DNA-templated Transcription (GO:0045893),Upregulated_GO_BP,0.004684107823482,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of DNA-templated Transcription (GO:0045893),Upregulated_GO_BP,0.004684107823482,JAK-STAT signalling,STAT1;STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of DNA-templated Transcription (GO:0045893),Upregulated_GO_BP,0.004684107823482,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Receptor Signaling Pathway Via STAT (GO:1904894),Upregulated_GO_BP,0.004684107823482,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Receptor Signaling Pathway Via STAT (GO:1904894),Upregulated_GO_BP,0.004684107823482,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Positive Regulation Of Phagocytosis (GO:0050766),Upregulated_GO_BP,0.004825125313934,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Activated T Cell Proliferation (GO:0046006),Upregulated_GO_BP,0.0048744360776488,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Regulation Of Neuroinflammatory Response (GO:0150077),Upregulated_GO_BP,0.0049272030691812,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Negative Regulation Of Response To External Stimulus (GO:0032102),Upregulated_GO_BP,0.0050014688303613,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Clathrin-Coated Endocytic Vesicle Membrane (GO:0030669),Upregulated_GO_CC,0.0051082737945486,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+MicroRNAs in cancer,Upregulated_KEGG,0.0052297311229892,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Interleukin-12-Mediated Signaling Pathway (GO:0035722),Upregulated_GO_BP,0.0052635279846085,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Regulation Of Glial Cell Proliferation (GO:0060251),Upregulated_GO_BP,0.0052635279846085,TNF signalling,TNF,Candidate biological connection; requires further validation.
+T-helper 17 Cell Lineage Commitment (GO:0072540),Upregulated_GO_BP,0.0052635279846085,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Receptor Signaling Pathway Via JAK-STAT (GO:0046427),Upregulated_GO_BP,0.0057628394684155,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Receptor Signaling Pathway Via JAK-STAT (GO:0046427),Upregulated_GO_BP,0.0057628394684155,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Regulation Of miRNA Transcription (GO:1902893),Upregulated_GO_BP,0.0060690294134959,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of miRNA Transcription (GO:1902893),Upregulated_GO_BP,0.0060690294134959,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Cell Adhesion (GO:0045785),Upregulated_GO_BP,0.0063999917877393,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Cell Adhesion (GO:0045785),Upregulated_GO_BP,0.0063999917877393,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Enzyme-Linked Receptor Protein Signaling Pathway (GO:0007167),Upregulated_GO_BP,0.0068270204446005,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Negative Regulation Of Viral Process (GO:0048525),Upregulated_GO_BP,0.0069330280928695,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Negative Regulation Of Viral Process (GO:0048525),Upregulated_GO_BP,0.0069330280928695,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Receptor Signaling Pathway Via STAT (GO:0097696),Upregulated_GO_BP,0.007222875380544,JAK-STAT signalling,JAK2;STAT1;STAT3,Candidate biological connection; requires further validation.
+Response To Lipid (GO:0033993),Upregulated_GO_BP,0.0072595332041937,JAK-STAT signalling,JAK2;STAT3,Candidate biological connection; requires further validation.
+Yersinia infection,Upregulated_KEGG,0.0073293010241743,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Cell-Cell Adhesion (GO:0022409),Upregulated_GO_BP,0.0074325447323961,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Clathrin-Coated Endocytic Vesicle (GO:0045334),Upregulated_GO_CC,0.0075118630469671,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Cellular Response To Growth Factor Stimulus (GO:0071363),Upregulated_GO_BP,0.0079283673927732,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Phosphorylation (GO:0042327),Upregulated_GO_BP,0.0082547978682212,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Mononuclear Cell Migration (GO:0071675),Upregulated_GO_BP,0.0084695774169197,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Leukocyte Adhesion To Vascular Endothelial Cell (GO:0061756),Upregulated_GO_BP,0.0084695774169197,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Osteoclast Differentiation (GO:0045672),Upregulated_GO_BP,0.0084695774169197,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Osteoclast Differentiation (GO:0045672),Upregulated_GO_BP,0.0084695774169197,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Apoptotic Process (GO:0043065),Upregulated_GO_BP,0.0085741854413561,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Cellular Response To Organic Substance (GO:0071310),Upregulated_GO_BP,0.0087461262699393,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Cellular Response To Organic Substance (GO:0071310),Upregulated_GO_BP,0.0087461262699393,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Response To Corticosteroid (GO:0031960),Upregulated_GO_BP,0.0087461262699393,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of MAP Kinase Activity (GO:0043406),Upregulated_GO_BP,0.0087461262699393,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of MAP Kinase Activity (GO:0043406),Upregulated_GO_BP,0.0087461262699393,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Regulation Of NIK/NF-kappaB Signaling (GO:1901222),Upregulated_GO_BP,0.0087461262699393,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of NIK/NF-kappaB Signaling (GO:1901222),Upregulated_GO_BP,0.0087461262699393,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Negative Regulation Of Defense Response (GO:0031348),Upregulated_GO_BP,0.0087461262699393,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Cellular Response To Interleukin-12 (GO:0071349),Upregulated_GO_BP,0.0087461262699393,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Cellular Response To Organic Cyclic Compound (GO:0071407),Upregulated_GO_BP,0.0087461262699393,TNF signalling,TNF,Candidate biological connection; requires further validation.
+T-helper 17 Cell Differentiation (GO:0072539),Upregulated_GO_BP,0.0087461262699393,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Regulation Of Interleukin-17 Production (GO:0032660),Upregulated_GO_BP,0.0087461262699393,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Regulation Of Interleukin-17 Production (GO:0032660),Upregulated_GO_BP,0.0087461262699393,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Wound Healing (GO:0042060),Upregulated_GO_BP,0.0087646976816541,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Programmed Cell Death (GO:0043068),Upregulated_GO_BP,0.0092215778166234,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Protein Tyrosine Kinase Activity (GO:0004713),Upregulated_GO_MF,0.0093052648152125,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Negative Regulation Of Viral Genome Replication (GO:0045071),Upregulated_GO_BP,0.0094447981717583,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Defense Response To Virus By Host (GO:0050691),Upregulated_GO_BP,0.0097653446602244,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Regulation Of Defense Response To Virus By Host (GO:0050691),Upregulated_GO_BP,0.0097653446602244,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Positive Regulation Of Myeloid Leukocyte Differentiation (GO:0002763),Upregulated_GO_BP,0.0097653446602244,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Myeloid Leukocyte Differentiation (GO:0002763),Upregulated_GO_BP,0.0097653446602244,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Regulation Of Erythrocyte Differentiation (GO:0045646),Upregulated_GO_BP,0.0097653446602244,JAK-STAT signalling,STAT1;STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Cellular Component Biogenesis (GO:0044089),Upregulated_GO_BP,0.0100364826972569,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Monooxygenase Activity (GO:0032770),Upregulated_GO_BP,0.0103681737276632,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Epithelial Cell Migration (GO:0010634),Upregulated_GO_BP,0.0108716323718471,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Extrinsic Component Of Cytoplasmic Side Of Plasma Membrane (GO:0031234),Upregulated_GO_CC,0.01087813920373,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Positive Regulation Of T Cell Differentiation (GO:0045582),Upregulated_GO_BP,0.0109081183365539,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Response To Peptide Hormone (GO:0043434),Upregulated_GO_BP,0.0112190684142893,JAK-STAT signalling,STAT1;STAT3,Candidate biological connection; requires further validation.
+Regulation Of Endothelial Cell Migration (GO:0010594),Upregulated_GO_BP,0.0115062435805115,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Endocytic Vesicle Membrane (GO:0030666),Upregulated_GO_CC,0.0115985359636244,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Clathrin-Coated Vesicle Membrane (GO:0030665),Upregulated_GO_CC,0.0115985359636244,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+HIF-1 signaling pathway,Upregulated_KEGG,0.0121493564980017,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Receptor Signaling Pathway Via JAK-STAT (GO:0007259),Upregulated_GO_BP,0.0128322610556891,JAK-STAT signalling,JAK2;STAT1;STAT3,Candidate biological connection; requires further validation.
+Interferon-Mediated Signaling Pathway (GO:0140888),Upregulated_GO_BP,0.0128322610556891,JAK-STAT signalling,JAK2;STAT1,Candidate biological connection; requires further validation.
+Dilated cardiomyopathy,Upregulated_KEGG,0.0130564977221344,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Epithelial To Mesenchymal Transition (GO:0001837),Upregulated_GO_BP,0.0131212975793364,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Regulation Of Cytokine Production Involved In Immune Response (GO:0002718),Upregulated_GO_BP,0.0131889089091363,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Cytokine Production Involved In Immune Response (GO:0002718),Upregulated_GO_BP,0.0131889089091363,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Cellular Response To Interleukin-6 (GO:0071354),Upregulated_GO_BP,0.0131889089091363,JAK-STAT signalling,JAK2;STAT3,Candidate biological connection; requires further validation.
+Negative Regulation Of Lipid Localization (GO:1905953),Upregulated_GO_BP,0.0133230160375689,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Secondary Palate Development (GO:0062009),Upregulated_GO_BP,0.0133230160375689,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Regulation Of Viral Genome Replication (GO:0045069),Upregulated_GO_BP,0.0136643822341341,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Neuron Differentiation (GO:0030182),Upregulated_GO_BP,0.0142710119980717,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Negative Regulation Of Cytokine Production Involved In Immune Response (GO:0002719),Upregulated_GO_BP,0.0147642165780633,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Homotypic Cell-Cell Adhesion (GO:0034112),Upregulated_GO_BP,0.0147642165780633,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Embryonic Organ Development (GO:0048568),Upregulated_GO_BP,0.0151034628323515,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Protein Kinase B Signaling (GO:0043491),Upregulated_GO_BP,0.0159997076383087,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Negative Regulation Of Wound Healing (GO:0061045),Upregulated_GO_BP,0.0159997076383087,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Leukocyte Proliferation (GO:0070663),Upregulated_GO_BP,0.0181055706854183,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Cellular Response To Transforming Growth Factor Beta Stimulus (GO:0071560),Upregulated_GO_BP,0.0181055706854183,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Cellular Response To Transforming Growth Factor Beta Stimulus (GO:0071560),Upregulated_GO_BP,0.0181055706854183,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Gliogenesis (GO:0014015),Upregulated_GO_BP,0.0181055706854183,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Interleukin-27-Mediated Signaling Pathway (GO:0070106),Upregulated_GO_BP,0.0181055706854183,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Genitalia Development (GO:0048806),Upregulated_GO_BP,0.0185638383812544,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Embryonic Digestive Tract Development (GO:0048566),Upregulated_GO_BP,0.0185638383812544,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of T-helper 17 Type Immune Response (GO:2000318),Upregulated_GO_BP,0.0185638383812544,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of T-helper 17 Type Immune Response (GO:2000318),Upregulated_GO_BP,0.0185638383812544,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Positive Regulation Of Alpha-Beta T Cell Proliferation (GO:0046641),Upregulated_GO_BP,0.0185638383812544,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Alpha-Beta T Cell Proliferation (GO:0046641),Upregulated_GO_BP,0.0185638383812544,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Cellular Response To Hormone Stimulus (GO:0032870),Upregulated_GO_BP,0.0185638383812544,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Regulation Of Platelet Aggregation (GO:0090330),Upregulated_GO_BP,0.0187749255115596,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Positive Regulation Of Nitric Oxide Biosynthetic Process (GO:0045429),Upregulated_GO_BP,0.0187749255115596,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Interferon-Alpha Production (GO:0032647),Upregulated_GO_BP,0.0187749255115596,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Positive Regulation Of Cold-Induced Thermogenesis (GO:0120162),Upregulated_GO_BP,0.0187749255115596,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Necroptosis,Upregulated_KEGG,0.0191896216668117,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Necroptosis,Upregulated_KEGG,0.0191896216668117,JAK-STAT signalling,JAK2;STAT1;STAT3,Candidate biological connection; requires further validation.
+Regulation Of Cold-Induced Thermogenesis (GO:0120161),Upregulated_GO_BP,0.019384853937946,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Positive Regulation Of NIK/NF-kappaB Signaling (GO:1901224),Upregulated_GO_BP,0.0207754923359305,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of NIK/NF-kappaB Signaling (GO:1901224),Upregulated_GO_BP,0.0207754923359305,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Immune Response (GO:0050778),Upregulated_GO_BP,0.0222630173075505,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Activation Of Protein Kinase Activity (GO:0032147),Upregulated_GO_BP,0.0222630173075505,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Activation Of Protein Kinase Activity (GO:0032147),Upregulated_GO_BP,0.0222630173075505,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Protein Kinase B Signaling (GO:0051897),Upregulated_GO_BP,0.022867707525884,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Endothelial Cell Migration (GO:0010595),Upregulated_GO_BP,0.022867707525884,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Nitric Oxide Metabolic Process (GO:1904407),Upregulated_GO_BP,0.0229191419861068,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Mononuclear Cell Migration (GO:0071677),Upregulated_GO_BP,0.0229191419861068,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Extrinsic Apoptotic Signaling Pathway In Absence Of Ligand (GO:2001239),Upregulated_GO_BP,0.0229191419861068,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Extrinsic Apoptotic Signaling Pathway (GO:2001236),Upregulated_GO_BP,0.0230128508119996,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Leukocyte Tethering Or Rolling (GO:0050901),Upregulated_GO_BP,0.0233582717293297,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of I-kappaB kinase/NF-kappaB Signaling (GO:0043122),Upregulated_GO_BP,0.0233582717293297,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of I-kappaB kinase/NF-kappaB Signaling (GO:0043122),Upregulated_GO_BP,0.0233582717293297,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Regulation Of I-kappaB kinase/NF-kappaB Signaling (GO:0043122),Upregulated_GO_BP,0.0233582717293297,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Non-Membrane Spanning Protein Tyrosine Kinase Activity (GO:0004715),Upregulated_GO_MF,0.0244466554611252,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Regulation Of Feeding Behavior (GO:0060259),Upregulated_GO_BP,0.025493422976813,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Cell Activation (GO:0050867),Upregulated_GO_BP,0.025493422976813,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Positive Regulation Of Granulocyte Macrophage Colony-Stimulating Factor Production (GO:0032725),Upregulated_GO_BP,0.025493422976813,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Adaptive Immune Response Based On Somatic Recombination Of Immune Receptors Built From Immunoglobulin Superfamily Domains (GO:0002824),Upregulated_GO_BP,0.025493422976813,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Adaptive Immune Response Based On Somatic Recombination Of Immune Receptors Built From Immunoglobulin Superfamily Domains (GO:0002824),Upregulated_GO_BP,0.025493422976813,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Regulation Of Neuron Death (GO:1901214),Upregulated_GO_BP,0.0259423621595505,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Human immunodeficiency virus 1 infection,Upregulated_KEGG,0.0263927214847719,TNF signalling,TNF,Candidate biological connection; requires further validation.
+T cell receptor signaling pathway,Upregulated_KEGG,0.0266388556908858,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Negative Regulation Of Cellular Catabolic Process (GO:0031330),Upregulated_GO_BP,0.028253475409862,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Negative Regulation Of Cysteine-Type Endopeptidase Activity (GO:2000117),Upregulated_GO_BP,0.0285722958360719,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Vascular Wound Healing (GO:0061043),Upregulated_GO_BP,0.0285722958360719,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Podosome Assembly (GO:0071801),Upregulated_GO_BP,0.0285722958360719,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Negative Regulation Of Cell Differentiation (GO:0045596),Upregulated_GO_BP,0.0291358754607692,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Negative Regulation Of Cell Differentiation (GO:0045596),Upregulated_GO_BP,0.0291358754607692,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Hepatitis B,Upregulated_KEGG,0.0295572449706326,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Hepatitis B,Upregulated_KEGG,0.0295572449706326,JAK-STAT signalling,JAK2;STAT1;STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Protein-Containing Complex Assembly (GO:0031334),Upregulated_GO_BP,0.0327683580568166,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Interleukin-6-Mediated Signaling Pathway (GO:0070102),Upregulated_GO_BP,0.0327683580568166,JAK-STAT signalling,JAK2;STAT3,Candidate biological connection; requires further validation.
+Regulation Of Natural Killer Cell Activation (GO:0032814),Upregulated_GO_BP,0.0327683580568166,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Regulation Of Granulocyte Macrophage Colony-Stimulating Factor Production (GO:0032645),Upregulated_GO_BP,0.0327683580568166,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Regulation Of MHC Class II Biosynthetic Process (GO:0045346),Upregulated_GO_BP,0.0327683580568166,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Negative Regulation Of Extrinsic Apoptotic Signaling Pathway (GO:2001237),Upregulated_GO_BP,0.0327683580568166,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Negative Regulation Of Extrinsic Apoptotic Signaling Pathway In Absence Of Ligand (GO:2001240),Upregulated_GO_BP,0.0340835110581697,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Interleukin-17 Production (GO:0032740),Upregulated_GO_BP,0.0340835110581697,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Positive Regulation Of Interleukin-17 Production (GO:0032740),Upregulated_GO_BP,0.0340835110581697,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+Negative Regulation Of Signal Transduction In Absence Of Ligand (GO:1901099),Upregulated_GO_BP,0.0340835110581697,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Lipid Storage (GO:0010883),Upregulated_GO_BP,0.0340835110581697,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Skin Development (GO:0043588),Upregulated_GO_BP,0.0342815743660819,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Peptidyl-Serine Phosphorylation (GO:0033138),Upregulated_GO_BP,0.0342815743660819,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Renal System Development (GO:0072001),Upregulated_GO_BP,0.0352969097560628,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Transmembrane Receptor Protein Serine/Threonine Kinase Signaling Pathway (GO:0007178),Upregulated_GO_BP,0.0354581670367356,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Immune Effector Process (GO:0002699),Upregulated_GO_BP,0.0360118840084661,IL-23 signalling,IL23A,Candidate biological connection; requires further validation.
+Human T-cell leukemia virus 1 infection,Upregulated_KEGG,0.0363131449600832,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Nucleic Acid-Templated Transcription (GO:1903508),Upregulated_GO_BP,0.0376062839574448,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Nucleic Acid-Templated Transcription (GO:1903508),Upregulated_GO_BP,0.0376062839574448,JAK-STAT signalling,STAT1;STAT3,Candidate biological connection; requires further validation.
+Positive Regulation Of Nucleic Acid-Templated Transcription (GO:1903508),Upregulated_GO_BP,0.0376062839574448,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Epstein-Barr virus infection,Upregulated_KEGG,0.0376137283752762,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Epstein-Barr virus infection,Upregulated_KEGG,0.0376137283752762,JAK-STAT signalling,STAT1;STAT3,Candidate biological connection; requires further validation.
+Transforming Growth Factor Beta Receptor Signaling Pathway (GO:0007179),Upregulated_GO_BP,0.0398328474703662,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Negative Regulation Of Lipid Catabolic Process (GO:0050995),Upregulated_GO_BP,0.0415342404682813,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Membrane Protein Ectodomain Proteolysis (GO:0051043),Upregulated_GO_BP,0.0415342404682813,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Negative Regulation Of Lipid Metabolic Process (GO:0045833),Upregulated_GO_BP,0.0415342404682813,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Response To Purine-Containing Compound (GO:0014074),Upregulated_GO_BP,0.0415342404682813,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Adaptive Immune Response Based On Somatic Recombination Of Immune Receptors Built From Immunoglobulin Superfamily Domains (GO:0002460),Upregulated_GO_BP,0.0415342404682813,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Gonad Development (GO:0008406),Upregulated_GO_BP,0.0415342404682813,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Nitrogen Compound Metabolic Process (GO:0051173),Upregulated_GO_BP,0.0415342404682813,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Cellular Response To Interleukin-2 (GO:0071352),Upregulated_GO_BP,0.0415342404682813,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Interleukin-2-Mediated Signaling Pathway (GO:0038110),Upregulated_GO_BP,0.0415342404682813,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Myeloid Cell Differentiation (GO:0030099),Upregulated_GO_BP,0.0432778463238783,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.
+MAPK Cascade (GO:0000165),Upregulated_GO_BP,0.0439787277523949,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Fat Cell Differentiation (GO:0045598),Upregulated_GO_BP,0.0464407872592951,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Regulation Of Fat Cell Differentiation (GO:0045598),Upregulated_GO_BP,0.0464407872592951,Wnt signalling,WNT5A,Candidate biological connection; requires further validation.
+Positive Regulation Of Protein Modification Process (GO:0031401),Upregulated_GO_BP,0.04793181746666,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Notch Signaling Pathway (GO:0045747),Upregulated_GO_BP,0.04793181746666,JAK-STAT signalling,STAT3,Candidate biological connection; requires further validation.
+Response To Glucocorticoid (GO:0051384),Upregulated_GO_BP,0.0482783823928354,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Type I Interferon-Mediated Signaling Pathway (GO:0060337),Upregulated_GO_BP,0.0482783823928354,JAK-STAT signalling,STAT1,Candidate biological connection; requires further validation.
+Positive Regulation Of Neuron Apoptotic Process (GO:0043525),Upregulated_GO_BP,0.0482783823928354,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Positive Regulation Of Oxidoreductase Activity (GO:0051353),Upregulated_GO_BP,0.0482783823928354,TNF signalling,TNF,Candidate biological connection; requires further validation.
+Cellular Response To Virus (GO:0098586),Upregulated_GO_BP,0.0492766893803741,JAK-STAT signalling,JAK2,Candidate biological connection; requires further validation.

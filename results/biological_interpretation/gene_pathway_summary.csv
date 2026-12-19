@@ -1,0 +1,14 @@
+Symbol,Number_of_Significant_Pathways,Biological_Category,log2FoldChange
+ADAMTS4,12,Extracellular matrix remodelling,5.641739813031099
+CASP1,45,Inflammatory signalling,2.684217806332746
+CCL4,38,Chemokine signalling,4.019973421382306
+CXCL10,50,Chemokine signalling,4.963149297565291
+GBP1,22,Interferon response,3.3669040348623205
+GBP4,8,Interferon response,4.499226134404755
+GBP5,20,Interferon response,4.404727964129487
+ICAM1,35,Cell adhesion and immune-cell recruitment,3.968557258199505
+IL1A,55,Inflammatory cytokine signalling,6.025552763734621
+PDPN,26,Cellular interaction and tissue remodelling,5.044906081327206
+PLAU,31,Tissue remodelling,4.89865077467568
+REG3A,20,Intestinal antimicrobial defence,9.121471336468357
+SOCS3,14,Cytokine signalling regulation,4.9308248615233214

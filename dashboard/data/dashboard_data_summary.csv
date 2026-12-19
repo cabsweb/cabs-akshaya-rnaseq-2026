@@ -1,0 +1,4 @@
+Dataset,File,Description
+Key genes,key_genes.csv,Biological interpretation of selected Crohn's disease genes
+Significant pathways,significant_pathways.csv,Significant GO and KEGG enrichment records
+Therapeutic target mappings,therapeutic_targets.csv,Candidate therapeutic pathway associations

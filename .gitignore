@@ -1,0 +1,24 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets and API keys
+.env
+.env.*
+!.env.example
+
+# Raw and large datasets
+data/raw/
+data/annotation/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+.vscode/
