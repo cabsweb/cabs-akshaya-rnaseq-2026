@@ -737,19 +737,32 @@ elif page == "Therapeutic Targets":
 # AI RESEARCH ASSISTANT
 # ==========================================
 
+
 elif page == "AI Research Assistant":
 
     st.title("🧠 Crohn's RNA-seq Research Assistant")
 
     st.write(
-        "Ask questions about the genes, pathways and candidate "
-        "therapeutic associations identified in this project."
+        "Explore genes, pathways and candidate therapeutic "
+        "associations identified in this project."
     )
 
     st.info(
-        "This assistant retrieves information from the project's "
-        "curated CSV knowledge base. It does not independently "
-        "validate biological or clinical claims."
+        "The assistant uses the project's curated CSV knowledge base. "
+        "Gemini can provide explanations grounded in retrieved project data."
+    )
+
+    st.subheader("Optional Gemini AI")
+
+    api_key = st.text_input(
+        "Enter your Google Gemini API key",
+        type="password",
+        help="Optional. Your key is used for this session and is not saved in the project."
+    )
+
+    st.caption(
+        "Without an API key, the curated knowledge-base search "
+        "continues to work normally."
     )
 
     question = st.text_input(
@@ -766,14 +779,12 @@ elif page == "AI Research Assistant":
 
             query = question.lower().strip()
             found = False
+            context_parts = []
 
-            # ----------------------------------
             # SEARCH KEY GENES
-            # ----------------------------------
-
             gene_matches = genes[
                 genes["Symbol"].fillna("").str.lower().apply(
-                    lambda value: value in query
+                    lambda value: bool(value) and value in query
                 )
             ]
 
@@ -798,30 +809,25 @@ elif page == "AI Research Assistant":
                         f"{gene['padj']:.3e}"
                     )
 
-                    st.write(
-                        "**Biological function:**",
-                        gene["Gene_Function"]
-                    )
+                    st.write("**Biological function:**", gene["Gene_Function"])
+                    st.write("**Crohn's relevance:**", gene["Crohns_Relevance"])
+                    st.write("**Therapeutic relevance:**", gene["Therapeutic_Relevance"])
 
-                    st.write(
-                        "**Crohn's disease relevance:**",
-                        gene["Crohns_Relevance"]
-                    )
-
-                    st.write(
-                        "**Therapeutic relevance:**",
-                        gene["Therapeutic_Relevance"]
+                    context_parts.append(
+                        f"Gene: {gene['Symbol']}\n"
+                        f"Log2 fold change: {gene['log2FoldChange']}\n"
+                        f"Adjusted p-value: {gene['padj']}\n"
+                        f"Biological function: {gene['Gene_Function']}\n"
+                        f"Crohn's relevance: {gene['Crohns_Relevance']}\n"
+                        f"Therapeutic relevance: {gene['Therapeutic_Relevance']}"
                     )
 
                     st.divider()
 
-            # ----------------------------------
             # SEARCH PATHWAYS
-            # ----------------------------------
-
             pathway_matches = pathways[
                 pathways["Term"].fillna("").str.lower().apply(
-                    lambda value: value in query
+                    lambda value: bool(value) and value in query
                 )
             ]
 
@@ -834,44 +840,34 @@ elif page == "AI Research Assistant":
 
                     st.markdown(f"### {pathway['Term']}")
 
-                    st.write(
-                        "**Category:**",
-                        pathway["Analysis_Category"]
-                    )
-
+                    st.write("**Category:**", pathway["Analysis_Category"])
                     st.write(
                         "**Adjusted p-value:**",
                         f"{pathway['Adjusted_P_value']:.3e}"
                     )
+                    st.write("**Biological meaning:**", pathway["Biological_Meaning"])
+                    st.write("**Crohn's relevance:**", pathway["Crohns_Relevance"])
+                    st.write("**Associated genes:**", pathway["Genes"])
 
-                    st.write(
-                        "**Biological meaning:**",
-                        pathway["Biological_Meaning"]
-                    )
-
-                    st.write(
-                        "**Crohn's relevance:**",
-                        pathway["Crohns_Relevance"]
-                    )
-
-                    st.write(
-                        "**Associated genes:**",
-                        pathway["Genes"]
+                    context_parts.append(
+                        f"Pathway: {pathway['Term']}\n"
+                        f"Category: {pathway['Analysis_Category']}\n"
+                        f"Adjusted p-value: {pathway['Adjusted_P_value']}\n"
+                        f"Biological meaning: {pathway['Biological_Meaning']}\n"
+                        f"Crohn's relevance: {pathway['Crohns_Relevance']}\n"
+                        f"Associated genes: {pathway['Genes']}"
                     )
 
                     st.divider()
 
-            # ----------------------------------
             # SEARCH THERAPEUTIC TARGETS
-            # ----------------------------------
-
             target_matches = targets[
                 targets["Therapeutic_Pathway"].fillna("").str.lower().apply(
-                    lambda value: value in query
+                    lambda value: bool(value) and value in query
                 )
                 |
                 targets["Matched_Genes"].fillna("").str.lower().apply(
-                    lambda value: value in query
+                    lambda value: bool(value) and value in query
                 )
             ]
 
@@ -893,10 +889,77 @@ elif page == "AI Research Assistant":
                     hide_index=True
                 )
 
-            # ----------------------------------
-            # FALLBACK
-            # ----------------------------------
+                for _, target in target_matches.iterrows():
 
+                    context_parts.append(
+                        f"Enrichment term: {target['Enrichment_Term']}\n"
+                        f"Therapeutic pathway: {target['Therapeutic_Pathway']}\n"
+                        f"Matched genes: {target['Matched_Genes']}\n"
+                        f"Interpretation: {target['Interpretation']}"
+                    )
+
+            # GEMINI-POWERED EXPLANATION
+            if found and api_key.strip():
+
+                st.subheader("Gemini AI Explanation")
+
+                try:
+
+                    from google import genai
+
+                    client = genai.Client(api_key=api_key.strip())
+
+                    project_context = "\n\n".join(context_parts)
+
+                    prompt = f"""
+                    You are a scientific research assistant.
+
+                    Answer the user's question using ONLY the project
+                    information supplied below.
+
+                    Do not invent genes, results, pathways, statistics,
+                    clinical conclusions or references.
+
+                    Clearly distinguish statistical associations from
+                    causal biological mechanisms.
+
+                    Do not claim that a candidate therapeutic target
+                    proves treatment effectiveness.
+
+                    If the supplied information does not answer part
+                    of the question, clearly state that limitation.
+
+                    PROJECT INFORMATION:
+                    {project_context}
+
+                    USER QUESTION:
+                    {question}
+                    """
+
+                    response = client.models.generate_content(
+                        model="gemini-3.5-flash-lite",
+                        contents=prompt
+                    )
+
+                    st.markdown(response.text)
+
+                except Exception as error:
+
+                    st.error(
+                        "Gemini could not generate an explanation. "
+                        "The knowledge-base results above are still available."
+                    )
+
+                    st.caption(f"Technical detail: {error}")
+
+            elif found:
+
+                st.info(
+                    "Enter a Gemini API key to receive an AI-generated "
+                    "explanation. Your curated search results are available above."
+                )
+
+            # FALLBACK
             if not found:
 
                 st.warning(
@@ -905,9 +968,9 @@ elif page == "AI Research Assistant":
                 )
 
                 st.write(
-                    "Try searching with a gene symbol such as CXCL10, "
-                    "a pathway name such as Cytokine-cytokine receptor "
-                    "interaction, or a target such as TNF signalling."
+                    "Try a gene such as CXCL10, a pathway such as "
+                    "Cytokine-cytokine receptor interaction, or a target "
+                    "such as TNF signalling."
                 )
 
             st.caption(
@@ -915,6 +978,7 @@ elif page == "AI Research Assistant":
                 "It does not directly establish protein abundance, "
                 "protein activity or treatment effectiveness."
             )
+
 
 elif page == "Scientific Limitations & Reliability":
 
