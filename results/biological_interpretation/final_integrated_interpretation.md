@@ -193,547 +193,547 @@ This project investigates gene expression differences between Crohn's disease an
 ## 3. Candidate therapeutic target associations
 - Target-pathway mapping records: 541
 
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT3 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2;STAT3 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **IL-23 signalling**: IL23A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1;STAT3 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **Wnt signalling**: WNT5A — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT3 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: STAT1 — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **TNF signalling**: TNF — Candidate biological connection; requires further validation.
-- **JAK-STAT signalling**: JAK2 — Candidate biological connection; requires further validation.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **IL-23 signalling**: IL23A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1;STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **Wnt signalling**: WNT5A — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT3 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: STAT1 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **TNF signalling**: TNF — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
+- **JAK-STAT signalling**: JAK2 — The candidate gene occurs in the gene list for this enriched term. This does not establish activation or enrichment of the candidate signalling pathway.
 
 ## 4. Sensitivity analysis
 The analysis excluding sample GSM5021305 retained substantial overlap with the primary differential expression results. The major upregulated inflammatory and immune pathway findings were also consistent across the primary and sensitivity analyses.

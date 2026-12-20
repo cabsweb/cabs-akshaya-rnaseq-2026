@@ -17,6 +17,24 @@ QC_DIR = ROOT / "results" / "quality_control"
 DEG_DIR = ROOT / "results" / "differential_expression"
 
 DEG_FILE = DEG_DIR / "final_DESeq2_all_genes_annotated.csv"
+def format_pvalue(value):
+    if pd.isna(value):
+        return "NA"
+    if value < 0.001:
+        return f"{value:.2e}"
+    return f"{value:.4f}"
+
+
+def format_fold_change(value):
+    if pd.isna(value):
+        return "NA"
+    return f"{value:+.2f}"
+
+
+def format_number(value):
+    if pd.isna(value):
+        return "NA"
+    return f"{value:,.0f}"
 
 st.set_page_config(
     page_title="Crohn's Disease RNA-seq Explorer",
@@ -29,70 +47,153 @@ st.set_page_config(
 # CUSTOM DASHBOARD DESIGN
 # ==========================================
 
+
 st.markdown("""
 <style>
+    /* Main application */
     .stApp {
-        background-color: #f0f9ff;
+        background-color: #ADD8E6;
+        color: #172B4D;
     }
 
+    /* Main content text */
+    .stApp p,
+    .stApp li,
+    .stApp label,
+    .stApp .stMarkdown {
+        color: #26364A;
+    }
+
+    /* Headings */
+    h1, h2, h3, h4 {
+        color: #142D4E !important;
+        font-weight: 700 !important;
+    }
+
+    /* Sidebar */
     [data-testid="stSidebar"] {
-        background-color: #176B87;
+        background-color: #17365D;
     }
 
     [data-testid="stSidebar"] * {
         color: #FFFFFF !important;
     }
 
-    h1 {
-        color: #12304A;
-        font-weight: 700;
+    [data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p {
+        color: #FFFFFF !important;
     }
 
-    h2, h3 {
-        color: #176B72;
-        font-weight: 600;
-    }
-
+    /* Metric cards */
     [data-testid="stMetric"] {
-        background-color: #fff5f7;
-        border: 1px solid #DCE6EF;
-        padding: 18px;
+        background-color: #FFFFFF;
+        border: 1px solid #CBD5E1;
         border-radius: 12px;
-        box-shadow: 0 2px 8px rgba(16, 42, 67, 0.05);
+        padding: 18px;
+        box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06);
     }
 
     [data-testid="stMetricLabel"] {
-        color: #526777;
+        color: #334155 !important;
+        font-weight: 600 !important;
     }
 
     [data-testid="stMetricValue"] {
-        color: #176B72;
-        font-weight: 700;
+        color: #123B63 !important;
+        font-weight: 750 !important;
     }
 
-    div[data-testid="stDataFrame"] {
-        border: 1px solid #DCE6EF;
-        border-radius: 10px;
-    }
-
-    div.stButton > button {
-        background-color: #176B72;
-        color: white;
+    /* Dataframes and tables */
+    [data-testid="stDataFrame"] {
+        border: 1px solid #CBD5E1;
         border-radius: 8px;
-        border: none;
-        padding: 8px 18px;
+        background-color: #FFFFFF;
     }
 
-    div.stButton > button:hover {
-        background-color: #12545A;
-        color: white;
+    /* Input fields */
+    .stTextInput input,
+    .stNumberInput input,
+    .stSelectbox div[data-baseweb="select"] {
+        background-color: #FFFFFF;
+        color: #172B4D !important;
+        border-color: #94A3B8;
     }
 
+    /* Buttons */
+    .stButton > button {
+    background-color: #123B63 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #123B63 !important;
+    font-weight: 600 !important;
+    }
+
+    .stButton > button p,
+    .stButton > button span {
+    color: #FFFFFF !important;
+    }
+
+    .stButton > button:hover {
+    background-color: #1D5685 !important;
+    color: #FFFFFF !important;
+    border-color: #1D5685 !important;
+    }
+
+    /* Informational messages */
+    [data-testid="stAlert"] {
+        border-radius: 8px;
+    }
+
+    /* Dividers */
     hr {
-        border-color: #DCE6EF;
+        border-color: #CBD5E1;
     }
+
+    /* Captions */
+    .stCaption,
+    [data-testid="stCaptionContainer"] {
+        color: #475569 !important;
+    }
+
+    /* Better spacing for charts */
+    [data-testid="stPlotlyChart"] {
+        width: 100%;
+        overflow: visible;
+    }
+
+/* Improve table readability */
+[data-testid="stDataFrame"] {
+    background-color: #FFFFFF !important;
+    border: 1px solid #94A3B8 !important;
+    border-radius: 10px;
+}
+
+/* Improve dataframe text visibility */
+[data-testid="stDataFrame"] * {
+    color: #172B4D;
+}
+
+/* Improve dataframe toolbar visibility */
+[data-testid="stDataFrame"] button {
+    color: #172B4D !important;
+}
+
+/* Improve dataframe container spacing */
+[data-testid="stDataFrame"] {
+    padding: 4px;
+}
+
+/* Improve chart readability */
+[data-testid="stPlotlyChart"] {
+    margin-top: 12px;
+    margin-bottom: 20px;
+}
+
 </style>
 """, unsafe_allow_html=True)
+
+# Consistent Plotly chart styling
+px.defaults.template = "plotly_white"
+px.defaults.width = None
+
 
 # ==========================================
 # DATA LOADING
@@ -551,10 +652,16 @@ elif page == "Differential Expression":
         "Expression Status"
     ]
 
+    display_deg = filtered_deg[display_columns].copy()
+
+    display_deg["baseMean"] = display_deg["baseMean"].map(format_number)
+    display_deg["log2FoldChange"] = display_deg["log2FoldChange"].map(format_fold_change)
+    display_deg["padj"] = display_deg["padj"].map(format_pvalue)
     st.dataframe(
-        filtered_deg[display_columns],
+        display_deg,
         use_container_width=True,
-        hide_index=True
+        hide_index=True,
+        height=450
     )
 
     # Download filtered results
@@ -607,12 +714,12 @@ elif page == "Key Gene Exploration":
 
         col1.metric(
             "Log2 Fold Change",
-            f"{gene['log2FoldChange']:.3f}"
+            format_fold_change(gene["log2FoldChange"])
         )
 
         col2.metric(
             "Adjusted p-value",
-            f"{gene['padj']:.3e}"
+            format_pvalue(gene["padj"])
         )
 
         for column in [
@@ -667,9 +774,16 @@ elif page == "Pathway Enrichment":
         subset=["Adjusted_P_value"]
     )
 
+    pathway_display = filtered.sort_values("Adjusted_P_value").copy()
+
+    pathway_display["Adjusted_P_value"] = (
+    pathway_display["Adjusted_P_value"].map(format_pvalue)
+    )
     st.dataframe(
-        filtered.sort_values("Adjusted_P_value"),
-        use_container_width=True
+        pathway_display,
+        use_container_width=True,
+        hide_index=True,
+        height=450
     )
 
     if not filtered.empty:
@@ -693,13 +807,14 @@ elif page == "Pathway Enrichment":
 
         st.plotly_chart(fig, use_container_width=True)
 
+
 # ==========================================
 # THERAPEUTIC TARGET EXPLORATION
 # ==========================================
 
 elif page == "Therapeutic Targets":
 
-    st.title("Therapeutic Target Exploration")
+    st.title("Candidate Signalling Pathway Exploration")
 
     st.write(
         "Explore candidate connections between enriched pathways "
@@ -707,7 +822,7 @@ elif page == "Therapeutic Targets":
     )
 
     target_options = sorted(
-        targets["Therapeutic_Pathway"].dropna().unique()
+        targets["Candidate_Signalling_Pathway"].dropna().unique()
     )
 
     selected_target = st.selectbox(
@@ -715,11 +830,41 @@ elif page == "Therapeutic Targets":
         target_options
     )
 
-    filtered_targets = targets[
-        targets["Therapeutic_Pathway"] == selected_target
-    ]
+    pathway_explanations = {
+        "IL-23 signalling": (
+            "IL-23 is involved in immune signalling and the "
+            "maintenance of inflammatory responses."
+        ),
+        "JAK-STAT signalling": (
+            "JAK-STAT proteins transmit signals from cytokine "
+            "receptors and regulate immune-related gene expression."
+        ),
+        "TNF signalling": (
+            "TNF is an inflammatory cytokine involved in immune "
+            "responses and intestinal inflammation."
+        ),
+        "Wnt signalling": (
+            "Wnt signalling contributes to intestinal epithelial "
+            "maintenance, tissue development and repair. WNT5A "
+            "is an exploratory association in this analysis."
+        )
+    }
 
     st.subheader(selected_target)
+
+    st.info(
+        pathway_explanations.get(
+            selected_target,
+            "This pathway has a potential biological association "
+            "with the selected gene-expression results. Further "
+            "validation is required."
+        )
+    )
+
+    filtered_targets = targets[
+        targets["Candidate_Signalling_Pathway"] == selected_target
+    ]
+
     st.metric("Matching records", len(filtered_targets))
 
     st.dataframe(
@@ -728,8 +873,9 @@ elif page == "Therapeutic Targets":
     )
 
     st.warning(
-        "These are candidate biological associations, not "
-        "confirmed therapeutic effects or treatment recommendations."
+         "These are exploratory candidate biological associations based on "
+         "gene overlap. They do not establish pathway activation, therapeutic "
+         "effectiveness, or treatment recommendations."
     )
 
 
@@ -862,7 +1008,7 @@ elif page == "AI Research Assistant":
 
             # SEARCH THERAPEUTIC TARGETS
             target_matches = targets[
-                targets["Therapeutic_Pathway"].fillna("").str.lower().apply(
+                targets["Candidate_Signalling_Pathway"].fillna("").str.lower().apply(
                     lambda value: bool(value) and value in query
                 )
                 |
@@ -880,7 +1026,7 @@ elif page == "AI Research Assistant":
                     target_matches[
                         [
                             "Enrichment_Term",
-                            "Therapeutic_Pathway",
+                            "Candidate_Signalling_Pathway",
                             "Matched_Genes",
                             "Interpretation"
                         ]
@@ -893,7 +1039,7 @@ elif page == "AI Research Assistant":
 
                     context_parts.append(
                         f"Enrichment term: {target['Enrichment_Term']}\n"
-                        f"Therapeutic pathway: {target['Therapeutic_Pathway']}\n"
+                        f"Therapeutic pathway: {target['Candidate_Signalling_Pathway']}\n"
                         f"Matched genes: {target['Matched_Genes']}\n"
                         f"Interpretation: {target['Interpretation']}"
                     )

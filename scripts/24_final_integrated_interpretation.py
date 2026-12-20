@@ -103,7 +103,11 @@ if "Adjusted_P_value" in target_summary.columns:
     target_summary = target_summary.sort_values("Adjusted_P_value")
 
 target_summary = target_summary.drop_duplicates(
-    subset=["Therapeutic_Pathway", "Matched_Genes", "Enrichment_Term"]
+    subset=[
+        "Candidate_Signalling_Pathway",
+        "Matched_Genes",
+        "Enrichment_Term"
+    ]
 )
 
 target_summary.to_csv(
@@ -176,7 +180,7 @@ report.append("")
 
 for _, row in target_summary.iterrows():
     report.append(
-        f"- **{row.get('Therapeutic_Pathway', 'Unknown')}**: "
+        f"- **{row.get('Candidate_Signalling_Pathway', 'Unknown')}**: "
         f"{row.get('Matched_Genes', 'NA')} — "
         f"{row.get('Interpretation', 'Requires further validation.')}"
     )
