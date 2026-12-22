@@ -8,7 +8,7 @@
 **Analysis Environment:** Python, VS Code, Streamlit and Plotly
 
 ---
-## *Live Demo*: https://cabs-akshaya-rnaseq-2026-4yqigiy76cm4p2txp8bv8z.streamlit.app/
+**Live Demo**: https://cabs-akshaya-rnaseq-2026-4yqigiy76cm4p2txp8bv8z.streamlit.app/
 
 ## 1. Project Overview
 
