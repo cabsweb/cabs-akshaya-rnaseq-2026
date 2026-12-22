@@ -1,6 +1,4 @@
-# Crohn's Disease RNA-seq Analysis & AI-Assisted Interactive Dashboard
-
-**CABS Data Science Winter Internship**
+# AI-Assisted Crohn’s Disease RNA-seq Dashboard
 
 **Research Area:** Bioinformatics, Gene Expression Analysis, Data Science and Biological Data Visualization
 
