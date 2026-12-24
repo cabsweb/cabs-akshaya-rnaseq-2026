@@ -209,11 +209,6 @@ The application is organized into eight sections:
 7. **AI Research Assistant** – A lightweight assistant that retrieves information from curated project datasets.
 8. **Scientific Limitations & Reliability** – Interpretation boundaries and sensitivity-analysis findings.
 
-**Current AI assistant implementation:**
-
-The initial assistant uses exact matching against curated gene, pathway and therapeutic-target datasets. It has been tested with known queries, including CXCL10, TNF signalling and Cytokine-cytokine receptor interaction. Unknown queries return a message indicating that the requested information is not available in the curated dataset.
-
-Gemini API / BYOK integration remains a planned enhancement and should not be confused with the current exact-match implementation.
 
 ## 11. Project Activity and Decision Log
 
