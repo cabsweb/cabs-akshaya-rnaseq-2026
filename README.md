@@ -8,10 +8,9 @@
 **Primary Comparison:** Crohn's Disease vs. Healthy Controls  
 **Analysis Environment:** Python, PyDESeq2, GSEApy, Streamlit and Plotly
 
-**Live Demo (P**  
-https://cabs-datascience-internship-4yqigiy76cm4p2txp8bv8z.streamlit.app/
+---
 
-**Live Demo (CABS Repository):**  
+**Live Demo**  
 https://cabs-akshaya-rnaseq-2026-4yqigiy76cm4p2txp8bv8z.streamlit.app/
 
 ---
