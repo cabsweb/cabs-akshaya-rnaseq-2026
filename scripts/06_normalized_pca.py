@@ -73,36 +73,143 @@ pca_df.to_csv(
     OUTPUT_DIR / "normalized_pca_coordinates.csv"
 )
 
-# Plot
-plt.figure(figsize=(9, 7))
+# ==========================================
+# PCA VISUALIZATION
+# ==========================================
 
+fig, ax = plt.subplots(figsize=(11, 8))
+
+# Consistent group colors
+color_palette = {
+    "Control": "#2878B5",
+    "Crohns": "#D9534F"
+}
+
+# Plot samples by condition
 for condition, group in pca_df.groupby("condition"):
-    plt.scatter(
+
+    ax.scatter(
         group["PC1"],
         group["PC2"],
         label=condition,
-        s=110
+        color=color_palette.get(condition, "#777777"),
+        s=150,
+        edgecolors="black",
+        linewidths=0.8,
+        alpha=0.9,
+        zorder=3
     )
+
+# Custom label positions for each sample
+label_offsets = {
+    "GSM5021302": (8, 10),
+    "GSM5021303": (10, -18),
+    "GSM5021304": (-55, 10),
+    "GSM5021305": (10, 12),
+    "GSM5021306": (-65, 15),
+    "GSM5021307": (12, -22),
+    "GSM5021308": (-55, 15),
+    "GSM5021309": (12, -18)
+}
 
 for sample, row in pca_df.iterrows():
-    plt.annotate(
+
+    offset = label_offsets.get(sample, (8, 8))
+
+    ax.annotate(
         sample,
         (row["PC1"], row["PC2"]),
-        xytext=(5, 5),
-        textcoords="offset points"
+        xytext=offset,
+        textcoords="offset points",
+        fontsize=9,
+        fontweight="medium",
+        bbox=dict(
+            boxstyle="round,pad=0.25",
+            facecolor="white",
+            edgecolor="lightgray",
+            alpha=0.9
+        ),
+        arrowprops=dict(
+            arrowstyle="-",
+            color="gray",
+            linewidth=0.6
+        ),
+        zorder=4
     )
 
+# Explained variance
 variance = pca.explained_variance_ratio_ * 100
 
-plt.xlabel(f"PC1 ({variance[0]:.2f}%)")
-plt.ylabel(f"PC2 ({variance[1]:.2f}%)")
-plt.title("PCA Using DESeq2 Normalized Counts")
-plt.legend()
+# Axis labels
+ax.set_xlabel(
+    f"PC1 ({variance[0]:.2f}% variance explained)",
+    fontsize=12,
+    fontweight="bold"
+)
+
+ax.set_ylabel(
+    f"PC2 ({variance[1]:.2f}% variance explained)",
+    fontsize=12,
+    fontweight="bold"
+)
+
+# Title
+ax.set_title(
+    "PCA Using DESeq2 Normalized Counts",
+    fontsize=15,
+    fontweight="bold",
+    pad=18
+)
+
+# Reference lines
+ax.axhline(
+    0,
+    color="gray",
+    linestyle="--",
+    linewidth=0.7,
+    alpha=0.5
+)
+
+ax.axvline(
+    0,
+    color="gray",
+    linestyle="--",
+    linewidth=0.7,
+    alpha=0.5
+)
+
+# Grid and legend
+ax.grid(
+    True,
+    linestyle=":",
+    alpha=0.3
+)
+
+ax.legend(
+    title="Sample Group",
+    fontsize=10,
+    title_fontsize=10,
+    frameon=True,
+    loc="best"
+)
+
+ax.tick_params(
+    axis="both",
+    labelsize=10
+)
+
+# Clean plot borders
+ax.spines["top"].set_visible(False)
+ax.spines["right"].set_visible(False)
+
 plt.tight_layout()
 
+# Save high-resolution figure
 plt.savefig(
     OUTPUT_DIR / "normalized_PCA.png",
-    dpi=300
+    dpi=300,
+    bbox_inches="tight",
+    facecolor="white"
 )
 
 plt.show()

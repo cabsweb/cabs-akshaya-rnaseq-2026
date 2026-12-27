@@ -77,6 +77,34 @@ dds = DeseqDataSet(
 dds.deseq2()
 
 # ---------------------------------------
+# 4A. Export DESeq2 normalized counts
+# ---------------------------------------
+
+normalized_counts = pd.DataFrame(
+    dds.layers["normed_counts"],
+    index=counts.index,
+    columns=counts.columns
+)
+
+# Convert to genes as rows and samples as columns
+normalized_counts = normalized_counts.T
+
+normalized_counts.index.name = "GeneID"
+
+normalized_counts = normalized_counts.reset_index()
+
+normalized_counts.to_csv(
+    output_dir / "deseq2_normalized_counts.csv",
+    index=False
+)
+
+print(
+    "\nDESeq2 normalized counts saved:",
+    output_dir / "deseq2_normalized_counts.csv"
+)
+
+
+# ---------------------------------------
 # 5. Statistical analysis
 # ---------------------------------------
 

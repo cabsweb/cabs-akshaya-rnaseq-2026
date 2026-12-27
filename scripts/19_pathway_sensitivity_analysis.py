@@ -24,14 +24,19 @@ annotation = pd.read_csv(
 print("DE columns:", de.columns.tolist())
 print("Annotation columns:", annotation.columns.tolist())
 
-# Merge GeneID with gene symbols
+# Merge GeneID with unique NCBI gene symbols
 de["GeneID"] = de["GeneID"].astype(str)
 annotation["GeneID"] = annotation["GeneID"].astype(str)
 
+annotation_unique = annotation[
+    ["GeneID", "Symbol", "Description"]
+].drop_duplicates(subset="GeneID")
+
 de = de.merge(
-    annotation[["GeneID", "Symbol", "Description"]],
+    annotation_unique,
     on="GeneID",
-    how="left"
+    how="left",
+    validate="one_to_one"
 )
 
 # Remove genes without valid symbols

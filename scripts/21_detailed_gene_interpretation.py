@@ -139,7 +139,8 @@ interpretation_df = interpretation_df.rename(
 final_df = df.merge(
     interpretation_df,
     on="Symbol",
-    how="left"
+    how="left",
+    validate="one_to_one"
 )
 
 # Save output

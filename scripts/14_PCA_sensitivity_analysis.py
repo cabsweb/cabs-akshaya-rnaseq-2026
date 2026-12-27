@@ -7,15 +7,24 @@ from pathlib import Path
 from sklearn.decomposition import PCA
 from sklearn.preprocessing import StandardScaler
 
-# --------------------------------------------------
-# 1. Load data
-# --------------------------------------------------
 
-counts_file = "data/raw/GSE164871_raw_counts.tsv.gz"
-annotation_file = "data/annotation/Human.GRCh38.p13.annot.tsv.gz"
+# ==========================================
+# PROJECT PATHS
+# ==========================================
 
-output_dir = Path("results/quality_control/PCA_sensitivity")
+BASE = Path(__file__).resolve().parent.parent
+
+counts_file = BASE / "data/raw/GSE164871_raw_counts.tsv.gz"
+annotation_file = BASE / "data/annotation/Human.GRCh38.p13.annot.tsv.gz"
+metadata_file = BASE / "data/metadata.csv"
+
+output_dir = BASE / "results/quality_control/PCA_sensitivity"
 output_dir.mkdir(parents=True, exist_ok=True)
+
+
+# ==========================================
+# LOAD DATA
+# ==========================================
 
 counts = pd.read_csv(
     counts_file,
@@ -23,6 +32,9 @@ counts = pd.read_csv(
     compression="gzip",
     index_col=0
 )
+
+counts.index = counts.index.astype(str)
+counts.columns = counts.columns.astype(str)
 
 annotation = pd.read_csv(
     annotation_file,
@@ -32,211 +44,272 @@ annotation = pd.read_csv(
     dtype={"GeneID": str}
 )
 
-counts.index = counts.index.astype(str)
+# FIX: Set GeneID as the annotation index
+annotation["GeneID"] = annotation["GeneID"].astype(str)
+annotation = annotation.set_index("GeneID")
 
-annotation = (
-    annotation.drop_duplicates("GeneID")
-    .set_index("GeneID")
-)
+metadata = pd.read_csv(metadata_file)
+metadata["sample"] = metadata["sample"].astype(str)
+metadata = metadata.set_index("sample")
 
-# Match genes
-common = counts.index.intersection(annotation.index)
+# Check sample matching
+if not counts.columns.isin(metadata.index).all():
+    raise ValueError(
+        "Some samples in the count matrix are missing from metadata."
+    )
 
-counts = counts.loc[common]
-annotation = annotation.loc[common]
+# Keep metadata order
+counts = counts[metadata.index]
 
-# --------------------------------------------------
-# 2. Low-count filtering
-# --------------------------------------------------
+
+# ==========================================
+# MATCH GENES WITH ANNOTATION
+# ==========================================
+
+common_genes = counts.index.intersection(annotation.index)
+
+counts = counts.loc[common_genes]
+annotation = annotation.loc[common_genes]
+
+print("Genes before filtering:", counts.shape[0])
+
+
+# ==========================================
+# LOW-COUNT FILTERING
+# ==========================================
 
 filtered = counts.loc[
     (counts >= 10).sum(axis=1) >= 4
 ].copy()
 
-print("Genes before filtering:", counts.shape[0])
 print("Genes after filtering:", filtered.shape[0])
 
-# --------------------------------------------------
-# 3. Identify gene categories
-# --------------------------------------------------
 
-symbols = annotation.loc[filtered.index, "Symbol"].fillna("").str.upper()
+# ==========================================
+# IDENTIFY MITOCHONDRIAL AND rRNA GENES
+# ==========================================
+
+symbols = (
+    annotation.loc[filtered.index, "Symbol"]
+    .fillna("")
+    .astype(str)
+    .str.upper()
+)
 
 gene_types = (
     annotation.loc[filtered.index, "GeneType"]
     .fillna("")
+    .astype(str)
     .str.lower()
 )
 
 chromosomes = (
     annotation.loc[filtered.index, "ChrAcc"]
     .fillna("")
+    .astype(str)
 )
 
 mito_mask = (
     symbols.str.startswith("MT-")
-    | chromosomes.str.startswith("NC_012920")
+    | chromosomes.str.contains("NC_012920", na=False)
 )
 
 rrna_mask = (
-    gene_types.str.contains("rrna", regex=False)
+    gene_types.str.contains("rrna", na=False)
     | symbols.str.contains(
-        r"^(?:RNA(?:18S|28S|5S|5\.8S)|MT-RNR)",
-        regex=True
+        r"^RNA(18S|28S|5S|5\.8S)|^MT-RNR",
+        na=False
     )
 )
 
-print("Filtered mitochondrial genes:", mito_mask.sum())
-print("Filtered rRNA genes:", rrna_mask.sum())
+print("Mitochondrial genes:", mito_mask.sum())
+print("rRNA genes:", rrna_mask.sum())
+print("Mitochondrial/rRNA overlap:", (mito_mask & rrna_mask).sum())
 
-# --------------------------------------------------
-# 4. Define four datasets
-# --------------------------------------------------
+
+# ==========================================
+# CREATE FOUR DATASETS
+# ==========================================
 
 datasets = {
     "All_genes": filtered,
     "Without_mito": filtered.loc[~mito_mask],
     "Without_rRNA": filtered.loc[~rrna_mask],
-    "Without_mito_rRNA": filtered.loc[~(mito_mask | rrna_mask)]
+    "Without_mito_rRNA": filtered.loc[
+        ~(mito_mask | rrna_mask)
+    ]
 }
 
-# --------------------------------------------------
-# 5. DESeq2-style median-of-ratios normalization
-# --------------------------------------------------
 
-def normalize_counts(data):
+# ==========================================
+# PCA SENSITIVITY ANALYSIS
+# ==========================================
 
-    values = data.to_numpy(dtype=float)
+summary_results = []
+all_coordinates = []
 
-    # Geometric means using only genes with no zero counts
-    positive = np.all(values > 0, axis=1)
+for analysis_name, data in datasets.items():
 
-    if positive.sum() == 0:
-        raise ValueError("No genes available for size-factor estimation.")
+    print("\nRunning:", analysis_name)
+    print("Genes:", data.shape[0])
 
-    log_geomeans = np.mean(
-        np.log(values[positive]),
-        axis=1
+    # --------------------------------------
+    # Median-of-ratios normalization
+    # --------------------------------------
+
+    positive_data = data.loc[
+        (data > 0).all(axis=1)
+    ]
+
+    if positive_data.empty:
+        raise ValueError(
+            f"No genes with positive counts in every sample for {analysis_name}"
+        )
+
+    geometric_means = np.exp(
+        np.log(positive_data).mean(axis=1)
     )
 
-    geomeans = np.exp(log_geomeans)
+    size_factors = (
+        positive_data.div(geometric_means, axis=0)
+        .median(axis=0)
+    )
 
-    ratios = values[positive] / geomeans[:, None]
+    normalized = data.div(size_factors, axis=1)
 
-    size_factors = np.median(ratios, axis=0)
+    # Log transformation
+    log_normalized = np.log2(normalized + 1)
 
-    normalized = values / size_factors
-
-    return pd.DataFrame(
-        np.log2(normalized + 1),
-        index=data.index,
-        columns=data.columns
-    ), size_factors
-
-# --------------------------------------------------
-# 6. Perform PCA for each dataset
-# --------------------------------------------------
-
-results = []
-variance_results = []
-plot_data = {}
-
-for name, data in datasets.items():
-
-    print(f"\nRunning PCA: {name}")
-
-    expression, size_factors = normalize_counts(data)
-
+    # --------------------------------------
     # Select top 500 variable genes
-    variances = expression.var(axis=1)
+    # --------------------------------------
 
-    top_genes = variances.nlargest(
-        min(500, len(variances))
+    gene_variances = log_normalized.var(axis=1)
+
+    top_genes = gene_variances.nlargest(
+        min(500, len(gene_variances))
     ).index
 
-    selected = expression.loc[top_genes]
+    expression = log_normalized.loc[top_genes]
 
-    # Transpose: samples x genes
-    X = selected.T
+    # --------------------------------------
+    # Standard scaling
+    # --------------------------------------
 
-    # Standardize genes
-    X_scaled = StandardScaler().fit_transform(X)
+    scaled_expression = StandardScaler().fit_transform(
+        expression.T
+    )
+
+    # --------------------------------------
+    # PCA
+    # --------------------------------------
 
     pca = PCA(n_components=2)
 
-    coordinates = pca.fit_transform(X_scaled)
+    coordinates = pca.fit_transform(
+        scaled_expression
+    )
 
     coords = pd.DataFrame(
         coordinates,
-        index=X.index,
+        index=expression.columns,
         columns=["PC1", "PC2"]
     )
 
-    coords.index.name = "Sample"
-    coords["Condition"] = [
-        "Control" if sample.endswith(("1302", "1303", "1304", "1305"))
-        else "Crohns"
-        for sample in coords.index
+    coords.index.name = "sample"
+
+    # Assign conditions using metadata
+    coords["Condition"] = metadata.loc[
+        coords.index, "condition"
     ]
 
+    coords["Analysis"] = analysis_name
+
+    # --------------------------------------
+    # Save individual coordinates
+    # --------------------------------------
+
     coords.to_csv(
-        output_dir / f"{name}_coordinates.csv"
+        output_dir / f"{analysis_name}_coordinates.csv"
     )
 
-    variance = pca.explained_variance_ratio_ * 100
+    all_coordinates.append(coords.reset_index())
 
-    variance_results.append({
-        "Analysis": name,
-        "Genes_used": len(data),
-        "PC1_variance": variance[0],
-        "PC2_variance": variance[1],
-        "Total_variance": variance.sum()
+    # --------------------------------------
+    # Store summary
+    # --------------------------------------
+
+    pc1 = pca.explained_variance_ratio_[0] * 100
+    pc2 = pca.explained_variance_ratio_[1] * 100
+
+    summary_results.append({
+        "Analysis": analysis_name,
+        "Genes": data.shape[0],
+        "PC1_variance": pc1,
+        "PC2_variance": pc2,
+        "Total_variance": pc1 + pc2
     })
 
-    coords["Analysis"] = name
-    results.append(coords.reset_index())
+    print(f"PC1: {pc1:.3f}%")
+    print(f"PC2: {pc2:.3f}%")
+    print(f"Total variance: {pc1 + pc2:.3f}%")
 
-    plot_data[name] = coords
 
-    print("Genes used:", len(data))
-    print("Size factors:", np.round(size_factors, 3))
-    print("PC1 variance:", round(variance[0], 3))
-    print("PC2 variance:", round(variance[1], 3))
-    print("Total variance:", round(variance.sum(), 3))
+# ==========================================
+# SAVE SUMMARY AND COMBINED COORDINATES
+# ==========================================
 
-# --------------------------------------------------
-# 7. Save summary
-# --------------------------------------------------
+summary_df = pd.DataFrame(summary_results)
 
-summary = pd.DataFrame(variance_results)
-
-summary.to_csv(
+summary_df.to_csv(
     output_dir / "PCA_sensitivity_summary.csv",
     index=False
 )
 
-all_coordinates = pd.concat(results, ignore_index=True)
+combined_coordinates = pd.concat(
+    all_coordinates,
+    ignore_index=True
+)
 
-all_coordinates.to_csv(
+combined_coordinates.to_csv(
     output_dir / "PCA_sensitivity_all_coordinates.csv",
     index=False
 )
 
-print("\nPCA sensitivity summary:")
-print(summary.round(3).to_string(index=False))
+print("\nPCA SENSITIVITY SUMMARY")
+print(summary_df.to_string(index=False))
 
-# --------------------------------------------------
-# 8. Plot four PCA comparisons
-# --------------------------------------------------
 
-fig, axes = plt.subplots(2, 2, figsize=(13, 10))
+# ==========================================
+# PLOT FOUR PCA COMPARISONS
+# ==========================================
 
-for ax, (name, coords) in zip(
-    axes.flatten(),
-    plot_data.items()
-):
+fig, axes = plt.subplots(
+    2, 2,
+    figsize=(15, 12)
+)
 
-    for condition in ["Control", "Crohns"]:
+axes = axes.flatten()
+
+colors = {
+    "Control": "steelblue",
+    "Crohns": "indianred"
+}
+
+for i, (analysis_name, data) in enumerate(datasets.items()):
+
+    ax = axes[i]
+
+    coords = pd.read_csv(
+        output_dir / f"{analysis_name}_coordinates.csv",
+        index_col="sample"
+    )
+
+    variance_row = summary_df[
+        summary_df["Analysis"] == analysis_name
+    ].iloc[0]
+
+    for condition, color in colors.items():
 
         subset = coords[
             coords["Condition"] == condition
@@ -245,41 +318,72 @@ for ax, (name, coords) in zip(
         ax.scatter(
             subset["PC1"],
             subset["PC2"],
+            color=color,
+            s=110,
+            edgecolor="black",
+            linewidth=0.8,
             label=condition,
-            s=85
+            alpha=0.9
         )
 
         for sample, row in subset.iterrows():
+
             ax.annotate(
                 sample,
                 (row["PC1"], row["PC2"]),
-                fontsize=8,
-                xytext=(5, 5),
-                textcoords="offset points"
+                xytext=(5, 6),
+                textcoords="offset points",
+                fontsize=8
             )
 
-    variance_row = summary[
-        summary["Analysis"] == name
-    ].iloc[0]
-
-    ax.set_title(
-        f"{name}\n"
-        f"PC1: {variance_row['PC1_variance']:.2f}% | "
-        f"PC2: {variance_row['PC2_variance']:.2f}%"
+    ax.axhline(
+        0,
+        color="gray",
+        linestyle="--",
+        linewidth=0.7
     )
 
-    ax.set_xlabel("PC1")
-    ax.set_ylabel("PC2")
+    ax.axvline(
+        0,
+        color="gray",
+        linestyle="--",
+        linewidth=0.7
+    )
+
+    ax.set_title(
+        analysis_name.replace("_", " "),
+        fontsize=12,
+        fontweight="bold"
+    )
+
+    ax.set_xlabel(
+        f"PC1 ({variance_row['PC1_variance']:.2f}%)"
+    )
+
+    ax.set_ylabel(
+        f"PC2 ({variance_row['PC2_variance']:.2f}%)"
+    )
+
     ax.legend()
-    ax.grid(alpha=0.2)
+    ax.grid(
+        alpha=0.2
+    )
+
+fig.suptitle(
+    "PCA Sensitivity Analysis: Mitochondrial and rRNA Gene Removal",
+    fontsize=15,
+    fontweight="bold"
+)
 
 plt.tight_layout()
 
 plt.savefig(
     output_dir / "PCA_sensitivity_comparison.png",
-    dpi=300
+    dpi=300,
+    bbox_inches="tight"
 )
 
 plt.show()
 
-print("\nPCA sensitivity analysis completed.")
+print("\nPCA sensitivity analysis completed successfully.")
+print("Results saved in:", output_dir)
