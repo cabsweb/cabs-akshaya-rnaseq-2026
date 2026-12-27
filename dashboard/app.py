@@ -195,43 +195,119 @@ px.defaults.template = "plotly_white"
 px.defaults.width = None
 
 
+
 # ==========================================
 # DATA LOADING
 # ==========================================
 
 @st.cache_data
 def load_data():
+
+    # Load dashboard data
     genes = pd.read_csv(DATA_DIR / "key_genes.csv")
     pathways = pd.read_csv(DATA_DIR / "significant_pathways.csv")
     targets = pd.read_csv(DATA_DIR / "therapeutic_targets.csv")
 
-    qc = pd.read_csv(QC_DIR / "sample_qc_report.csv", index_col=0)
-    pca = pd.read_csv(QC_DIR / "normalized_pca_coordinates.csv", index_col=0)
-    mito = pd.read_csv(QC_DIR / "mitochondrial_rRNA_QC.csv")
+    # Load filtered raw gene expression counts
+    ROOT_DIR = Path(__file__).resolve().parent.parent
+
+    expression_file = (
+    ROOT_DIR
+    / "results"
+    / "differential_expression"
+    / "deseq2_normalized_counts.csv"
+    )
+
+    expression_data = pd.read_csv(expression_file)
+    
+    # Define sample groups
+    control_samples = [
+        "GSM5021302",
+        "GSM5021303",
+        "GSM5021304",
+        "GSM5021305"
+    ]
+
+    crohns_samples = [
+        "GSM5021306",
+        "GSM5021307",
+        "GSM5021308",
+        "GSM5021309"
+    ]
+
+    # Load quality control data
+    qc = pd.read_csv(
+        QC_DIR / "sample_qc_report.csv",
+        index_col=0
+    )
+
+    pca = pd.read_csv(
+        QC_DIR / "normalized_pca_coordinates.csv",
+        index_col=0
+    )
+
+    mito = pd.read_csv(
+        QC_DIR / "mitochondrial_rRNA_QC.csv"
+    )
 
     sensitivity = pd.read_csv(
         QC_DIR / "PCA_sensitivity" / "PCA_sensitivity_summary.csv"
     )
 
+    # Load differential expression results
     deg = pd.read_csv(DEG_FILE)
 
-    return genes, pathways, targets, qc, pca, mito, sensitivity, deg
+    # Return all loaded data
+    return (
+        genes,
+        pathways,
+        targets,
+        qc,
+        pca,
+        mito,
+        sensitivity,
+        deg,
+        expression_data,
+        control_samples,
+        crohns_samples
+    )
 
+
+# ==========================================
+# LOAD DATA INTO DASHBOARD
+# ==========================================
 
 try:
     (
-        genes, pathways, targets, qc, pca,
-        mito, sensitivity, deg
+        genes,
+        pathways,
+        targets,
+        qc,
+        pca,
+        mito,
+        sensitivity,
+        deg,
+        expression_data,
+        control_samples,
+        crohns_samples
     ) = load_data()
 
 except Exception as error:
     st.error(f"Could not load dashboard data: {error}")
     st.stop()
 
-# Prepare differential expression data
+
+# ==========================================
+# PREPARE DIFFERENTIAL EXPRESSION DATA
+# ==========================================
+
 required_deg_columns = [
-    "GeneID", "Symbol", "Description",
-    "log2FoldChange", "padj", "baseMean"
+    "GeneID",
+    "Symbol",
+    "Description",
+    "log2FoldChange",
+    "padj",
+    "baseMean"
 ]
 
 missing_columns = [
@@ -243,23 +319,30 @@ if missing_columns:
     st.error(f"Missing DEG columns: {missing_columns}")
     st.stop()
 
+
 deg["log2FoldChange"] = pd.to_numeric(
-    deg["log2FoldChange"], errors="coerce"
+    deg["log2FoldChange"],
+    errors="coerce"
 )
 
 deg["padj"] = pd.to_numeric(
-    deg["padj"], errors="coerce"
+    deg["padj"],
+    errors="coerce"
 )
 
 deg["baseMean"] = pd.to_numeric(
-    deg["baseMean"], errors="coerce"
+    deg["baseMean"],
+    errors="coerce"
 )
 
 deg = deg.dropna(
     subset=["log2FoldChange", "padj"]
 ).copy()
 
-deg["padj"] = deg["padj"].clip(lower=1e-300, upper=1.0)
+deg["padj"] = deg["padj"].clip(
+    lower=1e-300,
+    upper=1.0
+)
 
 deg["-log10(padj)"] = -np.log10(deg["padj"])
 
@@ -290,14 +373,16 @@ page = st.sidebar.radio(
         "Key Gene Exploration",
         "Pathway Enrichment",
         "Therapeutic Targets",
+        "Independent Validation",
         "AI Research Assistant",
         "Scientific Limitations & Reliability"
     ]
 )
 
 st.sidebar.markdown("---")
-st.sidebar.caption("NCBI GEO Dataset: GSE164871")
-st.sidebar.caption("Crohn's Disease vs Healthy Controls")
+st.sidebar.caption("Primary Dataset: GSE164871")
+st.sidebar.caption("Independent Validation: GSE221161")
+st.sidebar.caption("Crohn's Disease vs Non-IBD")
 
 # ==========================================
 # PROJECT OVERVIEW
@@ -357,7 +442,7 @@ elif page == "Quality Control & PCA":
     qc_display = qc.copy()
     qc_display.index.name = "Sample"
 
-    st.dataframe(qc_display, use_container_width=True)
+    st.dataframe(qc_display, width="stretch")
 
     qc_chart = qc.reset_index()
     qc_chart = qc_chart.rename(
@@ -378,7 +463,7 @@ elif page == "Quality Control & PCA":
                 "condition": "Group"
             }
         )
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     with col2:
         fig = px.bar(
@@ -392,41 +477,134 @@ elif page == "Quality Control & PCA":
                 "condition": "Group"
             }
         )
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     st.divider()
 
-    st.subheader("Normalized PCA")
+    
+    # ==================================
+    # INTERACTIVE PCA COMPARISON
+    # ==================================
 
-    pca_display = pca.reset_index().rename(
-        columns={pca.reset_index().columns[0]: "Sample"}
+    st.subheader("Interactive PCA Comparison")
+
+    pca_options = {
+        "CPM": {
+            "file": "CPM_PCA_coordinates.csv",
+            "sample_col": "Unnamed: 0",
+            "pc1": 53.969,
+            "pc2": 16.136
+        },
+        "DESeq2 Normalized": {
+            "file": "DESeq2_PCA_coordinates.csv",
+            "sample_col": "sample",
+            "pc1": 46.598,
+            "pc2": 15.985
+        },
+        "Filtered Log-Normalized": {
+            "file": "Filtered_DESeq2_LogNormalized_PCA_coordinates.csv",
+            "sample_col": "sample",
+            "pc1": 46.961,
+            "pc2": 18.088
+        },
+        "Filtered VST": {
+            "file": "Filtered_DESeq2_VST_PCA_coordinates.csv",
+            "sample_col": "sample",
+            "pc1": 52.301,
+            "pc2": 12.947
+        }
+    }
+
+    selected_pca = st.selectbox(
+        "Select PCA normalization method",
+        list(pca_options.keys())
+    )
+
+    pca_config = pca_options[selected_pca]
+
+    pca_file = (
+        Path(__file__).resolve().parent.parent
+        / "results"
+        / "quality_control"
+        / pca_config["file"]
+    )
+
+    selected_pca_data = pd.read_csv(pca_file)
+
+    selected_pca_data = selected_pca_data.rename(
+        columns={
+            pca_config["sample_col"]: "Sample"
+        }
     )
 
     fig = px.scatter(
-        pca_display,
+        selected_pca_data,
         x="PC1",
         y="PC2",
         color="condition",
         text="Sample",
-        title="PCA: Crohn's Disease vs Control",
+        title=f"PCA: {selected_pca}",
         labels={
-            "PC1": "PC1 (46.60%)",
-            "PC2": "PC2 (15.99%)",
+            "PC1": f"PC1 ({pca_config['pc1']:.2f}%)",
+            "PC2": f"PC2 ({pca_config['pc2']:.2f}%)",
             "condition": "Group"
         }
     )
 
-    fig.update_traces(textposition="top center")
-    st.plotly_chart(fig, use_container_width=True)
+    fig.update_traces(
+        textposition="top center",
+        marker=dict(size=12)
+    )
+
+    fig.update_layout(
+        template="plotly_white",
+        xaxis_title=f"PC1 ({pca_config['pc1']:.2f}%)",
+        yaxis_title=f"PC2 ({pca_config['pc2']:.2f}%)",
+        legend_title="Sample Group"
+    )
+
+    st.plotly_chart(
+        fig,
+        width="stretch"
+    )
+
+    total_variance = (
+        pca_config["pc1"] + pca_config["pc2"]
+    )
 
     st.caption(
-        "The first two principal components explain approximately "
-        "62.58% of the total variance."
+        f"{selected_pca}: PC1 and PC2 explain "
+        f"{total_variance:.2f}% of total variance."
     )
+        # ==================================
+    # MITOCHONDRIAL AND rRNA QC
+    # ==================================
 
     st.divider()
 
-    st.subheader("Mitochondrial and rRNA Composition")
+    st.subheader("Mitochondrial and rRNA Quality Assessment")
+
+    mito_display = mito.copy()
+
+    st.write(
+        "Proportion of mitochondrial and ribosomal RNA reads "
+        "across the eight samples."
+    )
+
+    st.dataframe(
+        mito_display[
+            [
+                "Sample",
+                "condition",
+                "Mitochondrial_percentage",
+                "rRNA_percentage"
+            ]
+        ].style.format({
+            "Mitochondrial_percentage": "{:.2f}%",
+            "rRNA_percentage": "{:.2f}%"
+        }),
+        width="stretch"
+    )
 
     col1, col2 = st.columns(2)
 
@@ -435,44 +613,89 @@ elif page == "Quality Control & PCA":
             mito,
             x="Sample",
             y="Mitochondrial_percentage",
-            title="Mitochondrial Read Percentage",
-            labels={"Mitochondrial_percentage": "Percentage (%)"}
+            color="condition",
+            title="Mitochondrial Reads by Sample",
+            labels={
+                "Mitochondrial_percentage": "Mitochondrial Reads (%)",
+                "condition": "Group"
+            }
         )
-        st.plotly_chart(fig, use_container_width=True)
+
+        st.plotly_chart(fig, width="stretch")
 
     with col2:
         fig = px.bar(
             mito,
             x="Sample",
             y="rRNA_percentage",
-            title="rRNA Read Percentage",
-            labels={"rRNA_percentage": "Percentage (%)"}
+            color="condition",
+            title="rRNA Reads by Sample",
+            labels={
+                "rRNA_percentage": "rRNA Reads (%)",
+                "condition": "Group"
+            }
         )
-        st.plotly_chart(fig, use_container_width=True)
+
+        st.plotly_chart(fig, width="stretch")
+
+    st.info(
+        "QC observation: GSM5021305 shows a notably higher "
+        "mitochondrial read proportion (77.99%) and rRNA read "
+        "proportion (16.57%). This sample was retained in the "
+        "primary analysis and evaluated separately through "
+        "sensitivity analysis."
+    )
+        # ==================================
+    # PCA SENSITIVITY ANALYSIS
+    # ==================================
 
     st.divider()
 
     st.subheader("PCA Sensitivity Analysis")
 
-    st.dataframe(sensitivity, use_container_width=True)
-
-    fig = px.bar(
-        sensitivity,
-        x="Analysis",
-        y=["PC1_variance", "PC2_variance"],
-        barmode="group",
-        title="PCA Variance Comparison",
-        labels={
-            "value": "Variance Explained (%)",
-            "variable": "Principal Component"
-        }
+    st.write(
+        "Comparison of PCA variance explained after excluding "
+        "mitochondrial and/or rRNA genes."
     )
 
-    st.plotly_chart(fig, use_container_width=True)
+    sensitivity_display = sensitivity.copy()
 
-    st.info(
-        "Removing mitochondrial and rRNA genes produced only "
-        "modest changes in the variance explained by PC1 and PC2."
+    st.dataframe(
+        sensitivity_display.style.format({
+            "PC1_variance": "{:.2f}%",
+            "PC2_variance": "{:.2f}%",
+            "Total_variance": "{:.2f}%"
+        }),
+        width="stretch"
+    )
+
+    fig = px.bar(
+        sensitivity_display,
+        x="Analysis",
+        y="Total_variance",
+        color="Analysis",
+        title="Total Variance Explained Across QC Sensitivity Analyses",
+        labels={
+            "Analysis": "Analysis Type",
+            "Total_variance": "PC1 + PC2 Variance (%)"
+        },
+        text_auto=".2f"
+    )
+
+    fig.update_layout(
+        template="plotly_white",
+        showlegend=False,
+        xaxis_title="Analysis",
+        yaxis_title="Total Variance Explained (%)"
+    )
+
+    st.plotly_chart(fig, width="stretch")
+
+    st.caption(
+        "Removing mitochondrial and rRNA genes produces only "
+        "a modest change in the variance explained by PC1 and PC2. "
+        "The overall PCA structure is therefore relatively robust "
+        "to these gene exclusions."
     )
 
 # ==========================================
@@ -565,7 +788,7 @@ elif page == "Differential Expression":
         legend_title="Expression Status"
     )
 
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     st.divider()
 
@@ -659,7 +882,7 @@ elif page == "Differential Expression":
     display_deg["padj"] = display_deg["padj"].map(format_pvalue)
     st.dataframe(
         display_deg,
-        use_container_width=True,
+        width="stretch",
         hide_index=True,
         height=450
     )
@@ -690,6 +913,7 @@ elif page == "Differential Expression":
         "the table are interactive exploration settings."
     )
 
+
 # ==========================================
 # KEY GENE EXPLORATION
 # ==========================================
@@ -697,18 +921,33 @@ elif page == "Differential Expression":
 elif page == "Key Gene Exploration":
 
     st.title("Key Gene Exploration")
-    st.write("Explore selected genes and their biological interpretations.")
+
+    st.write(
+        "Explore selected genes, their differential expression "
+        "and biological interpretations."
+    )
 
     if "Symbol" in genes.columns:
+
+        # Gene selection
         gene_options = sorted(
             genes["Symbol"].dropna().unique().tolist()
         )
 
-        selected_gene = st.selectbox("Select a gene", gene_options)
+        selected_gene = st.selectbox(
+            "Select a gene",
+            gene_options
+        )
 
-        gene = genes[genes["Symbol"] == selected_gene].iloc[0]
+        gene = genes[
+            genes["Symbol"] == selected_gene
+        ].iloc[0]
 
-        st.subheader(selected_gene)
+        st.subheader(f"Gene: {selected_gene}")
+
+        # ==================================
+        # DIFFERENTIAL EXPRESSION METRICS
+        # ==================================
 
         col1, col2 = st.columns(2)
 
@@ -722,36 +961,165 @@ elif page == "Key Gene Exploration":
             format_pvalue(gene["padj"])
         )
 
+        # ==================================
+        # BIOLOGICAL INTERPRETATION
+        # ==================================
+
+        st.subheader("Biological Interpretation")
+
         for column in [
             "Gene_Function",
             "Crohns_Relevance",
             "Therapeutic_Relevance",
             "Biological_Category"
         ]:
+
             if column in genes.columns:
-                st.markdown(f"**{column.replace('_', ' ')}**")
+
+                st.markdown(
+                    f"**{column.replace('_', ' ')}**"
+                )
+
                 st.write(gene[column])
 
-    st.subheader("All selected genes")
-    st.dataframe(genes, use_container_width=True)
+        # ==================================
+        # SAMPLE-LEVEL NORMALIZED EXPRESSION
+        # ==================================
+
+        st.subheader("Sample-Level Expression")
+
+        gene_id_match = deg.loc[
+            deg["Symbol"] == selected_gene,
+            "GeneID"
+        ]
+
+        if not gene_id_match.empty:
+
+            selected_gene_id = int(gene_id_match.iloc[0])
+
+            matching_expression = expression_data[
+                expression_data["GeneID"] == selected_gene_id
+            ]
+
+        else:
+            matching_expression = pd.DataFrame()
+
+        if not matching_expression.empty:
+
+            expression_values = matching_expression.iloc[0]
+
+            sample_data = []
+
+            for sample in control_samples:
+                sample_data.append({
+                    "Sample": sample,
+                    "Group": "Control",
+                    "Normalized Count": expression_values[sample]
+                })
+
+            for sample in crohns_samples:
+                sample_data.append({
+                    "Sample": sample,
+                    "Group": "Crohn's",
+                    "Normalized Count": expression_values[sample]
+                })
+
+            expression_df = pd.DataFrame(sample_data)
+
+            expression_df["Log2(Normalized Count + 1)"] = np.log2(
+                expression_df["Normalized Count"] + 1
+            )
+
+            fig_expression = px.bar(
+                expression_df,
+                x="Sample",
+                y="Log2(Normalized Count + 1)",
+                color="Group",
+                title=f"{selected_gene}: Normalized Expression Across Samples",
+                hover_data=["Normalized Count"],
+                barmode="group"
+            )
+
+            fig_expression.update_layout(
+                xaxis_title="Sample",
+                yaxis_title="Log2(Normalized Count + 1)",
+                template="plotly_white",
+                legend_title="Sample Group"
+            )
+
+            st.plotly_chart(
+                fig_expression,
+                width="stretch"
+            )
+
+            st.caption(
+                "Values represent log2-transformed DESeq2 size-factor-normalized "
+                "counts. These values support exploratory comparison of "
+                "expression across samples."
+            )
+
+        else:
+            st.warning(
+                f"No expression data found for {selected_gene}."
+            )
+
+    else:
+        st.error(
+            "The Symbol column is missing from key_genes.csv."
+        )
+
+    # ==========================================
+    # ALL SELECTED GENES
+    # ==========================================
+
+    st.subheader("All Selected Genes")
+
+    st.dataframe(
+        genes,
+        width="stretch"
+    )
+
+    # ==========================================
+    # LOG2 FOLD CHANGE VISUALIZATION
+    # ==========================================
 
     if "Symbol" in genes.columns:
+
         fig = px.bar(
             genes.sort_values("log2FoldChange"),
             x="log2FoldChange",
             y="Symbol",
             orientation="h",
-            title="Log2 Fold Change of Selected Genes"
+            title="Log2 Fold Change of Selected Genes",
+            color="log2FoldChange",
+            color_continuous_scale="RdBu_r"
         )
-        st.plotly_chart(fig, use_container_width=True)
+
+        fig.update_layout(
+            xaxis_title="Log2 Fold Change",
+            yaxis_title="Gene",
+            template="plotly_white"
+        )
+
+        st.plotly_chart(
+            fig,
+            width="stretch"
+        )
+
 
 # ==========================================
 # PATHWAY ENRICHMENT
 # ==========================================
 
+
 elif page == "Pathway Enrichment":
 
     st.title("Pathway Enrichment Explorer")
+
+    st.write(
+        "Explore significantly enriched biological pathways "
+        "across different enrichment categories."
+    )
 
     categories = sorted(
         pathways["Analysis_Category"].dropna().unique()
@@ -767,34 +1135,52 @@ elif page == "Pathway Enrichment":
     ].copy()
 
     filtered["Adjusted_P_value"] = pd.to_numeric(
-        filtered["Adjusted_P_value"], errors="coerce"
+        filtered["Adjusted_P_value"],
+        errors="coerce"
     )
 
     filtered = filtered.dropna(
         subset=["Adjusted_P_value"]
     )
 
-    pathway_display = filtered.sort_values("Adjusted_P_value").copy()
+    # ==================================
+    # PATHWAY TABLE
+    # ==================================
+
+    st.subheader("Enriched Pathway Results")
+
+    pathway_display = filtered.sort_values(
+        "Adjusted_P_value"
+    ).copy()
 
     pathway_display["Adjusted_P_value"] = (
-    pathway_display["Adjusted_P_value"].map(format_pvalue)
+        pathway_display["Adjusted_P_value"].map(format_pvalue)
     )
+
     st.dataframe(
         pathway_display,
-        use_container_width=True,
+        width="stretch",
         hide_index=True,
         height=450
     )
 
     if not filtered.empty:
+
         chart_data = filtered.nsmallest(
-            15, "Adjusted_P_value"
+            15,
+            "Adjusted_P_value"
         ).copy()
 
         chart_data["-log10 adjusted p-value"] = [
             -math.log10(max(value, 1e-300))
             for value in chart_data["Adjusted_P_value"]
         ]
+
+        # ==================================
+        # BAR CHART
+        # ==================================
+
+        st.subheader("Top Enriched Pathways")
 
         fig = px.bar(
             chart_data.sort_values("Adjusted_P_value"),
@@ -805,7 +1191,69 @@ elif page == "Pathway Enrichment":
             hover_data=["Adjusted_P_value"]
         )
 
-        st.plotly_chart(fig, use_container_width=True)
+        fig.update_layout(
+            template="plotly_white",
+            xaxis_title="-log10 Adjusted P-value",
+            yaxis_title="Pathway"
+        )
+
+        st.plotly_chart(
+            fig,
+            width="stretch"
+        )
+
+        # ==================================
+        # INTERACTIVE PATHWAY DOT PLOT
+        # ==================================
+
+        st.subheader("Pathway Significance Dot Plot")
+
+        if "Genes" in chart_data.columns:
+
+            chart_data["Gene_Count"] = (
+                chart_data["Genes"]
+                .fillna("")
+                .apply(
+                    lambda x: len([
+                        gene.strip()
+                        for gene in str(x).split(";")
+                        if gene.strip()
+                    ])
+                )
+            )
+
+            fig_dot = px.scatter(
+                chart_data,
+                x="-log10 adjusted p-value",
+                y="Term",
+                size="Gene_Count",
+                color="-log10 adjusted p-value",
+                hover_data={
+                    "Genes": True,
+                    "Gene_Count": True,
+                    "Adjusted_P_value": True
+                },
+                title="Pathway Significance and Gene Count",
+                size_max=30,
+                color_continuous_scale="Viridis"
+            )
+
+            fig_dot.update_layout(
+                template="plotly_white",
+                xaxis_title="-log10 Adjusted P-value",
+                yaxis_title="Pathway",
+                height=650
+            )
+
+            st.plotly_chart(
+                fig_dot,
+                width="stretch"
+            )
+
+        else:
+            st.warning(
+                "The Genes column is unavailable."
+            )
 
 
 # ==========================================
@@ -823,6 +1271,12 @@ elif page == "Therapeutic Targets":
 
     target_options = sorted(
         targets["Candidate_Signalling_Pathway"].dropna().unique()
+    )
+    if "Wnt signalling" not in target_options:
+        st.info(
+        "Wnt signalling: No significant Wnt-specific enrichment "
+        "was identified in this analysis. WNT5A was therefore "
+        "excluded from the candidate pathway mapping."
     )
 
     selected_target = st.selectbox(
@@ -842,11 +1296,6 @@ elif page == "Therapeutic Targets":
         "TNF signalling": (
             "TNF is an inflammatory cytokine involved in immune "
             "responses and intestinal inflammation."
-        ),
-        "Wnt signalling": (
-            "Wnt signalling contributes to intestinal epithelial "
-            "maintenance, tissue development and repair. WNT5A "
-            "is an exploratory association in this analysis."
         )
     }
 
@@ -869,7 +1318,7 @@ elif page == "Therapeutic Targets":
 
     st.dataframe(
         filtered_targets,
-        use_container_width=True
+        width="stretch"
     )
 
     st.warning(
@@ -1031,7 +1480,7 @@ elif page == "AI Research Assistant":
                             "Interpretation"
                         ]
                     ],
-                    use_container_width=True,
+                    width="stretch",
                     hide_index=True
                 )
 
@@ -1125,6 +1574,219 @@ elif page == "AI Research Assistant":
                 "protein activity or treatment effectiveness."
             )
 
+
+elif page == "Independent Validation":
+
+    st.title("Independent Validation — GSE221161")
+
+    st.write(
+        "This section evaluates whether the candidate genes identified "
+        "in the primary GSE164871 analysis are independently supported "
+        "by a second Crohn's disease colon RNA-seq dataset."
+    )
+
+    # ----------------------------------
+    # Load validation data
+    # ----------------------------------
+
+    validation_file = DATA_DIR / "validation_gene_comparison.csv"
+
+    if not validation_file.exists():
+        st.error("Validation data file was not found.")
+        st.stop()
+
+    validation_df = pd.read_csv(validation_file)
+
+    # ----------------------------------
+    # Dataset overview
+    # ----------------------------------
+
+    st.subheader("1. Independent Dataset Overview")
+
+    col1, col2, col3, col4 = st.columns(4)
+
+    col1.metric("Dataset", "GSE221161")
+    col2.metric("Crohn's samples", "56")
+    col3.metric("Non-IBD samples", "45")
+    col4.metric("Genes tested", "31,267")
+
+    st.caption(
+        "Colon tissue only. GSM6846724 was excluded following "
+        "the original authors' analysis."
+    )
+
+    st.markdown("---")
+
+    # ----------------------------------
+    # Validation summary
+    # ----------------------------------
+
+    st.subheader("2. Candidate Gene Validation")
+
+    total_genes = len(validation_df)
+
+    detected = (
+        validation_df["Gene_detected"].astype(str).str.lower() == "yes"
+    ).sum()
+
+    directionally_consistent = (
+        validation_df["Direction_agreement"].astype(str).str.lower() == "yes"
+    ).sum()
+
+    significant = (
+        validation_df["Validation_significance"]
+        .astype(str).str.lower() == "significant"
+    ).sum()
+
+    col1, col2, col3, col4 = st.columns(4)
+
+    col1.metric("Candidate genes", total_genes)
+    col2.metric("Detected", f"{detected}/{total_genes}")
+    col3.metric("Same direction", f"{directionally_consistent}/{total_genes}")
+    col4.metric("Significant", f"{significant}/{total_genes}")
+
+    st.success(
+        "All 15 candidate genes were detected, directionally consistent "
+        "and statistically significant in the independent dataset."
+    )
+
+    # ----------------------------------
+    # Fold-change comparison
+    # ----------------------------------
+
+    st.subheader("3. Original vs Validation Log2 Fold Change")
+
+    plot_df = validation_df[
+        ["Symbol", "Original_log2FC", "Validation_log2FC"]
+    ].melt(
+        id_vars="Symbol",
+        var_name="Dataset",
+        value_name="Log2 Fold Change"
+    )
+
+    plot_df["Dataset"] = plot_df["Dataset"].replace({
+        "Original_log2FC": "GSE164871",
+        "Validation_log2FC": "GSE221161"
+    })
+
+    fig = px.bar(
+        plot_df,
+        x="Symbol",
+        y="Log2 Fold Change",
+        color="Dataset",
+        barmode="group",
+        title="Comparison of 15 Candidate Genes Across Datasets",
+        template="plotly_white"
+    )
+
+    fig.update_layout(
+        xaxis_title="Candidate Gene",
+        yaxis_title="Log2 Fold Change",
+        legend_title="Dataset",
+        xaxis_tickangle=-45
+    )
+
+    st.plotly_chart(fig, use_container_width=True)
+
+    st.caption(
+        "Positive values indicate higher expression in Crohn's disease "
+        "relative to non-IBD controls."
+    )
+
+    # ----------------------------------
+    # Detailed comparison table
+    # ----------------------------------
+
+    st.subheader("4. Gene-Level Validation Results")
+
+    display_df = validation_df[
+        [
+            "Symbol",
+            "Original_log2FC",
+            "Original_padj",
+            "Validation_log2FC",
+            "Validation_padj",
+            "Direction_agreement",
+            "Validation_significance"
+        ]
+    ].copy()
+
+    display_df = display_df.rename(columns={
+        "Symbol": "Gene",
+        "Original_log2FC": "GSE164871 log2FC",
+        "Original_padj": "GSE164871 adjusted p-value",
+        "Validation_log2FC": "GSE221161 log2FC",
+        "Validation_padj": "GSE221161 adjusted p-value",
+        "Direction_agreement": "Direction consistent",
+        "Validation_significance": "Validation significance"
+    })
+
+    st.dataframe(
+        display_df.style.format({
+            "GSE164871 log2FC": "{:.3f}",
+            "GSE164871 adjusted p-value": "{:.2e}",
+            "GSE221161 log2FC": "{:.3f}",
+            "GSE221161 adjusted p-value": "{:.2e}"
+        }),
+        use_container_width=True,
+        hide_index=True
+    )
+
+    # ----------------------------------
+    # Batch sensitivity
+    # ----------------------------------
+
+    st.subheader("5. Batch Sensitivity Analysis")
+
+    col1, col2, col3 = st.columns(3)
+
+    col1.metric("Batch-adjusted DEGs", "14,567")
+    col2.metric("Without-batch DEGs", "14,822")
+    col3.metric("Candidate genes consistent", "15/15")
+
+    st.info(
+        "All 15 candidate genes retained their positive fold-change "
+        "direction and adjusted p-value below 0.05 in both the "
+        "batch-adjusted (~ batch + sex + status) and no-batch "
+        "(~ sex + status) models."
+    )
+
+    # ----------------------------------
+    # Interpretation and limitations
+    # ----------------------------------
+
+    st.subheader("6. Biological Interpretation")
+
+    st.markdown("""
+    The independent dataset supports the expression associations
+    identified in the primary Crohn's disease analysis.
+
+    The 15 candidate genes showed consistent upregulation across
+    both datasets. This provides independent support for the
+    candidate-gene signature associated with intestinal inflammation.
+    """)
+
+    st.subheader("7. Validation Limitations")
+
+    st.markdown("""
+    - The validation cohort has an imbalanced batch distribution,
+      including only one Crohn's sample in batch 1.
+    - Sex distribution differs between the disease and control groups.
+    - The original authors' model included TIN and an RUV-derived
+      factor, which were unavailable for this analysis.
+    - The Python expression filter approximated edgeR filterByExpr;
+      it was not an exact reproduction.
+    - Rounded Salmon-derived gene-level estimates were analyzed
+      using PyDESeq2.
+    - Gene-expression associations do not establish causality,
+      protein activity or therapeutic effectiveness.
+    """)
+
+    st.success(
+        "Conclusion: All 15 candidate genes showed independent "
+        "directional and statistical validation in GSE221161, "
+        "with consistent findings in the batch sensitivity comparison."
+    )
 
 elif page == "Scientific Limitations & Reliability":
 

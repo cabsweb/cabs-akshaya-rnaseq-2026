@@ -172,9 +172,13 @@ for _, row in significant_pathways.head(15).iterrows():
     )
     report.append("")
 
-report.append("## 3. Candidate therapeutic target associations")
+report.append("## 3. Candidate signalling pathway associations")
 report.append(
-    f"- Target-pathway mapping records: {len(target_summary)}"
+    f"- Candidate mapping records: {len(target_summary)}"
+)
+report.append(
+    "- These mappings represent gene-pathway associations "
+    "and do not establish therapeutic efficacy or drug-target validation."
 )
 report.append("")
 
@@ -221,8 +225,10 @@ report.append(
     "gene expression patterns in Crohn's disease samples. Enrichment "
     "results highlight cytokine signalling, inflammatory responses and "
     "extracellular matrix-related processes. Candidate associations "
-    "with TNF, IL-23, JAK-STAT and Wnt signalling provide directions "
-    "for further investigation."
+    "with TNF, IL-23 and JAK-STAT signalling provide directions for "
+    "further investigation. No explicitly Wnt-related significant "
+    "enrichment association was identified in the candidate mapping; "
+    "this does not rule out a role for Wnt signalling."
 )
 
 report_file = output_dir / "final_integrated_interpretation.md"

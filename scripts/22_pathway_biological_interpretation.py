@@ -71,10 +71,10 @@ for category, filename in files.items():
 
     # Identify adjusted p-value column
     padj_col = next(
-        (c for c in ["Adjusted P-value", "Adjusted P-value", "padj"]
+        (c for c in ["Adjusted P-value", "padj"]
          if c in data.columns),
-        None
-    )
+         None
+        )
 
     if padj_col is not None:
         data["Adjusted_P_value"] = pd.to_numeric(

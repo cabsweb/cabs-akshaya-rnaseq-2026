@@ -16,6 +16,12 @@ METADATA_FILE = BASE / "data/metadata.csv"
 OUTPUT_DIR = BASE / "results/quality_control"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
+# Consistent group colors
+GROUP_COLORS = {
+    "Control": "#2878B5",
+    "Crohns": "#D9534F"
+}
+
 # 1. Load raw counts and metadata
 counts = pd.read_csv(
     COUNTS_FILE,
@@ -46,8 +52,10 @@ filtered_counts = counts.loc[keep_genes].copy()
 print("\nLow-count filtering results")
 print("Genes before filtering:", counts.shape[0])
 print("Genes after filtering:", filtered_counts.shape[0])
-print("Genes removed:",
-      counts.shape[0] - filtered_counts.shape[0])
+print(
+    "Genes removed:",
+    counts.shape[0] - filtered_counts.shape[0]
+)
 
 # Save filtering summary
 summary = pd.DataFrame({
@@ -110,6 +118,7 @@ vst_counts.to_csv(
 def create_pca(expression, method):
 
     variances = expression.var(axis=1)
+
     top_genes = variances.nlargest(
         min(500, len(variances))
     ).index
@@ -133,55 +142,125 @@ def create_pca(expression, method):
         OUTPUT_DIR / f"{method}_PCA_coordinates.csv"
     )
 
-    plt.figure(figsize=(8, 6))
+    # PCA visualization
+    fig, ax = plt.subplots(figsize=(9, 7))
 
-    for group in result["condition"].unique():
+    for group in ["Control", "Crohns"]:
 
-        subset = result[result["condition"] == group]
+        subset = result[
+            result["condition"] == group
+        ]
 
-        plt.scatter(
+        ax.scatter(
             subset["PC1"],
             subset["PC2"],
             label=group,
-            s=100
+            color=GROUP_COLORS[group],
+            s=130,
+            edgecolor="black",
+            linewidth=0.8,
+            alpha=0.9,
+            zorder=3
         )
 
-        for sample in subset.index:
-            plt.annotate(
-                sample,
-                (
-                    result.loc[sample, "PC1"],
-                    result.loc[sample, "PC2"]
-                ),
-                fontsize=8
+    # Sample labels with small offsets
+    offsets = {
+        "GSM5021302": (-12, 9),
+        "GSM5021303": (-12, -15),
+        "GSM5021304": (8, -15),
+        "GSM5021305": (8, 9),
+        "GSM5021306": (8, -15),
+        "GSM5021307": (8, 9),
+        "GSM5021308": (-12, 9),
+        "GSM5021309": (8, 9)
+    }
+
+    for sample in result.index:
+
+        x = result.loc[sample, "PC1"]
+        y = result.loc[sample, "PC2"]
+
+        ax.annotate(
+            sample,
+            (x, y),
+            xytext=offsets.get(sample, (7, 7)),
+            textcoords="offset points",
+            fontsize=8,
+            bbox=dict(
+                boxstyle="round,pad=0.25",
+                facecolor="white",
+                edgecolor="lightgray",
+                alpha=0.85
             )
+        )
 
-    plt.xlabel(
-        f"PC1 ({pca.explained_variance_ratio_[0]*100:.2f}%)"
+    # Reference lines
+    ax.axhline(
+        0,
+        color="gray",
+        linestyle="--",
+        linewidth=0.8,
+        alpha=0.6
     )
 
-    plt.ylabel(
-        f"PC2 ({pca.explained_variance_ratio_[1]*100:.2f}%)"
+    ax.axvline(
+        0,
+        color="gray",
+        linestyle="--",
+        linewidth=0.8,
+        alpha=0.6
     )
 
-    plt.title(f"PCA - {method}")
-    plt.legend()
+    pc1 = pca.explained_variance_ratio_[0] * 100
+    pc2 = pca.explained_variance_ratio_[1] * 100
+
+    ax.set_xlabel(
+        f"PC1 ({pc1:.2f}% variance explained)",
+        fontsize=11
+    )
+
+    ax.set_ylabel(
+        f"PC2 ({pc2:.2f}% variance explained)",
+        fontsize=11
+    )
+
+    ax.set_title(
+        f"PCA - {method}",
+        fontsize=14,
+        fontweight="bold"
+    )
+
+    ax.legend(
+        title="Condition",
+        frameon=True
+    )
+
+    ax.grid(
+        alpha=0.2,
+        linestyle=":"
+    )
+
+    fig.patch.set_facecolor("white")
+    ax.set_facecolor("white")
+
     plt.tight_layout()
 
     plt.savefig(
         OUTPUT_DIR / f"{method}_PCA.png",
-        dpi=300
+        dpi=300,
+        bbox_inches="tight",
+        facecolor="white"
     )
 
     plt.close()
 
     print(f"\n{method}")
-    print("PC1:",
-          pca.explained_variance_ratio_[0] * 100)
-    print("PC2:",
-          pca.explained_variance_ratio_[1] * 100)
-    print("Total:",
-          pca.explained_variance_ratio_.sum() * 100)
+    print(f"PC1: {pc1:.3f}%")
+    print(f"PC2: {pc2:.3f}%")
+    print(
+        f"Total: "
+        f"{pca.explained_variance_ratio_.sum() * 100:.3f}%"
+    )
 
     print(result)
 

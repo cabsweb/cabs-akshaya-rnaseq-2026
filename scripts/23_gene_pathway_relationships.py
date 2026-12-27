@@ -30,7 +30,7 @@ all_results = []
 for category, filename in files.items():
 
     file_path = pathway_dir / filename
-
+    
     df = pd.read_csv(file_path)
 
     # Retain statistically significant pathways
@@ -64,7 +64,7 @@ for category, filename in files.items():
             "Adjusted P-value"
         ]]
     )
-
+gene_df = gene_df.drop_duplicates(subset="Symbol")
 # Combine results
 if all_results:
 
@@ -120,14 +120,14 @@ print("\nOutput files:")
 print(output_file)
 print(summary_file)
 
-print("\nGene-pathway relationships:")
-print(relationships.to_string(index=False))
+print("\nGene-pathway mapping completed!")
+print("Selected genes:", len(key_genes))
+print("Gene-pathway relationships:", len(relationships))
+print("Genes mapped:", relationships["Symbol"].nunique())
 
+print("\nGene mapping summary:")
+print(summary.to_string(index=False))
 
-print("\nColumns:")
-print(df.columns.tolist())
-
-print("\nFirst 10 rows:")
-print(df.head(10).to_string(index=False))
-
-print("\nTotal rows:", len(df))
+print("\nOutput files:")
+print(output_file)
+print(summary_file)

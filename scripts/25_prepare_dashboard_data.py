@@ -32,11 +32,17 @@ for source_name, destination_name in files.items():
 
     df = pd.read_csv(source_file)
 
-    # Basic validation
+        # Basic validation
     print(f"\nFile: {source_name}")
     print("Rows:", len(df))
     print("Columns:", len(df.columns))
     print("Missing values:", df.isnull().sum().sum())
+
+    if df.empty:
+        raise ValueError(f"Source file is empty: {source_file}")
+
+    if len(df.columns) == 0:
+        raise ValueError(f"Source file has no columns: {source_file}")
 
     # Copy validated dataset
     shutil.copy2(source_file, destination_file)

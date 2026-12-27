@@ -54,7 +54,11 @@ selected = selected[available_columns]
 
 # Add regulation status
 selected["Regulation"] = selected["log2FoldChange"].apply(
-    lambda x: "Upregulated" if x > 0 else "Downregulated"
+    lambda x: (
+        "Upregulated" if x > 0
+        else "Downregulated" if x < 0
+        else "No change"
+    ) if pd.notna(x) else "Unknown"
 )
 
 # Add interpretation categories

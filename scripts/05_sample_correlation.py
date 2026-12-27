@@ -38,24 +38,69 @@ correlation.to_csv(
     OUTPUT_DIR / "sample_correlation.csv"
 )
 
-# Plot heatmap
-plt.figure(figsize=(9, 7))
+# ==========================================
+# PLOT SAMPLE CORRELATION HEATMAP
+# ==========================================
+
+fig, ax = plt.subplots(figsize=(10, 8))
 
 sns.heatmap(
     correlation,
     annot=True,
+    fmt=".2f",
     cmap="vlag",
-    vmin=0,
+    vmin=-1,
     vmax=1,
-    fmt=".2f"
+    center=0,
+    square=True,
+    linewidths=0.8,
+    linecolor="white",
+    annot_kws={
+        "size": 11,
+        "weight": "bold"
+    },
+    cbar_kws={
+        "label": "Pearson Correlation Coefficient",
+        "shrink": 0.8
+    },
+    ax=ax
 )
 
-plt.title("Sample-to-Sample Expression Correlation")
+ax.set_title(
+    "Sample-to-Sample Expression Correlation",
+    fontsize=15,
+    fontweight="bold",
+    pad=18
+)
+
+ax.set_xlabel("Samples", fontsize=12, fontweight="bold")
+ax.set_ylabel("Samples", fontsize=12, fontweight="bold")
+
+# X-axis labels
+plt.xticks(
+    rotation=45,
+    ha="right",
+    fontsize=10
+)
+
+# Y-axis labels
+plt.yticks(
+    rotation=0,
+    fontsize=10
+)
+
+plt.subplots_adjust(
+    bottom=0.25,
+    left=0.20
+)
+
 plt.tight_layout()
 
 plt.savefig(
     OUTPUT_DIR / "sample_correlation_heatmap.png",
-    dpi=300
+    dpi=300,
+    bbox_inches="tight",
+    facecolor="white"
 )
 
 plt.show()
