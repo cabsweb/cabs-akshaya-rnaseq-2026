@@ -52,7 +52,7 @@ st.markdown("""
 <style>
     /* Main application */
     .stApp {
-        background-color: #ADD8E6;
+        background-color: #BFEFFF;
         color: #172B4D;
     }
 
@@ -478,7 +478,32 @@ elif page == "Quality Control & PCA":
             }
         )
         st.plotly_chart(fig, width="stretch")
+            # ==================================
+    # SAMPLE CORRELATION HEATMAP
+    # ==================================
 
+    st.subheader("Sample-to-Sample Correlation Heatmap")
+
+    st.write(
+        "Pearson correlation between samples based on "
+        "their gene-expression profiles."
+    )
+
+    correlation_file = (
+        Path(__file__).resolve().parent.parent
+        / "results"
+        / "quality_control"
+        / "sample_correlation_heatmap.png"
+    )
+
+    if correlation_file.exists():
+        st.image(
+            str(correlation_file),
+            caption="Sample-to-sample Pearson correlation heatmap",
+            width="stretch"
+        )
+    else:
+        st.warning("Sample correlation heatmap image was not found.")
     st.divider()
 
     
@@ -1326,6 +1351,30 @@ elif page == "Therapeutic Targets":
          "gene overlap. They do not establish pathway activation, therapeutic "
          "effectiveness, or treatment recommendations."
     )
+    st.divider()
+
+    st.subheader("Crohn's Disease Therapy Overview")
+
+    st.write(
+        "Overview of medicines approved for Crohn's disease "
+        "in the United States."
+    )
+
+    therapy_file = DATA_DIR / "crohns_therapy_overview.csv"
+
+    if therapy_file.exists():
+        therapy_data = pd.read_csv(therapy_file)
+
+        if not therapy_data.empty:
+            st.dataframe(
+                therapy_data,
+                width="stretch",
+                hide_index=True
+            )
+        else:
+            st.info("No therapy information is currently available.")
+    else:
+        st.warning("The Crohn's therapy overview file was not found.")
 
 
 # ==========================================

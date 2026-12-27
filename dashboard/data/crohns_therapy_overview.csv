@@ -1,1 +1,12 @@
+
 Name,Category,Mechanism,Regulatory_Status,Evidence_Source,Last_Verified
+Infliximab,Anti-TNF,TNF-alpha inhibitor,US FDA approved for Crohn's disease,FDA prescribing information,2026-12-27
+Adalimumab,Anti-TNF,TNF-alpha inhibitor,US FDA approved for Crohn's disease,FDA prescribing information,2026-12-27
+Certolizumab pegol,Anti-TNF,TNF-alpha inhibitor,US FDA approved for Crohn's disease,FDA prescribing information,2026-12-27
+Natalizumab,Integrin antagonist,Alpha-4 integrin inhibitor,US FDA approved for Crohn's disease,FDA prescribing information,2026-12-27
+Vedolizumab,Integrin antagonist,Alpha-4-beta-7 integrin inhibitor,US FDA approved for Crohn's disease,FDA prescribing information,2026-12-27
+Ustekinumab,IL-12/23 inhibitor,IL-12 and IL-23 p40 inhibitor,US FDA approved for Crohn's disease,FDA prescribing information,2026-12-27
+Risankizumab,IL-23 inhibitor,IL-23 p19 inhibitor,US FDA approved for Crohn's disease,FDA prescribing information,2026-12-27
+Upadacitinib,JAK inhibitor,JAK1-selective inhibitor,US FDA approved for Crohn's disease,FDA prescribing information,2026-12-27
+Mirikizumab,IL-23 inhibitor,IL-23 p19 inhibitor,US FDA approved for Crohn's disease,FDA prescribing information,2026-12-27
+Guselkumab,IL-23 inhibitor,IL-23 p19 inhibitor,US FDA approved for Crohn's disease,FDA prescribing information,2026-12-27
